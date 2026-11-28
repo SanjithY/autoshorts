@@ -1,108 +1,103 @@
 {
- "ts": 1795827612.3212242,
- "updated": "2026-11-28 01:00 UTC",
+ "ts": 1795906040.7482362,
+ "updated": "2026-11-28 22:47 UTC",
  "google_trends": [
   {
-   "query": "grizzlies vs timberwolves",
+   "query": "concacaf w championship",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Canada earns a spot at the 2027 Women's World Cup with a 4-0 qualifying victory over Panama",
+     "url": "https://www.wral.com/news/ap/993b8-canada-earns-a-spot-at-the-2027-womens-world-cup-with-a-4-0-qualifying-victory-over-panama/",
+     "source": "WRAL"
+    }
+   ]
+  },
+  {
+   "query": "kansas vs oklahoma st",
    "traffic": "5000+",
    "news": [
     {
-     "title": "T-Wolves rule out LaMelo Ball for NBA Cup game against Grizzlies due to ankle sprain",
-     "url": "https://sports.yahoo.com/nba/breaking-news/article/t-wolves-rule-out-lamelo-ball-for-nba-cup-game-against-grizzlies-due-to-ankle-sprain-190412110.html",
-     "source": "Yahoo Sports"
+     "title": "Live Game Thread & Updates for Kansas Football vs. Oklahoma State in Regular-Season Finale",
+     "url": "https://www.si.com/college/kansas/football/live-game-thread-updates-for-kansas-football-vs-oklahoma-state-regular-season-finale",
+     "source": "Sports Illustrated"
     }
    ]
   },
   {
-   "query": "ncaa football (fbs i)",
+   "query": "alex vesia",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "Dodgers notes: Alex Vesia, Shohei Ohtani, Royce Lewis",
+     "url": "https://www.truebluela.com/los-angeles-dodgers-news-notes/128262/dodgers-alex-vesia-yankees-shohei-ohtani-royce-lewis-charlie-barnes-braves-matt-sauer-astros",
+     "source": "True Blue LA"
+    }
+   ]
+  },
+  {
+   "query": "boise state vs co state",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "Where to watch Boise State vs CSU today: Time, TV channel for Week 13",
+     "url": "https://www.coloradoan.com/story/sports/csu/football/2026/11/28/boise-state-colorado-state-pac-12-football-channel-today-time-tv-schedule-streaming-info/92946596007/",
+     "source": "The Coloradoan"
+    }
+   ]
+  },
+  {
+   "query": "nets vs hornets",
    "traffic": "2000+",
    "news": [
     {
-     "title": "Latest Bowl Projections, 2026 CFP Playoff Bracket Scenarios and Week 13 Predictions",
-     "url": "https://bleacherreport.com/articles/25536913-latest-bowl-projections-2026-cfp-playoff-bracket-scenarios-and-week-13-predictions",
-     "source": "Bleacher Report"
+     "title": "How to watch Nets vs. Hornets: TV channel and streaming options for November 28",
+     "url": "https://www.nytimes.com/athletic/7818989/2026/11/28/nets-vs-hornets-stream-how-to-watch-nov-28/",
+     "source": "The New York Times"
     }
    ]
   },
   {
-   "query": "colin simmons",
+   "query": "agit kabayel",
    "traffic": "500+",
    "news": [
     {
-     "title": "EDGE Colin Simmons, OL Andre Cojoe listed as questionable for Texas on Tuesday's SEC Availability Report",
-     "url": "https://247sports.com/college/texas/article/edge-colin-simmons-ol-andre-cojoe-listed-as-questionable-for-texas-on-tuesdays-sec-availability-report-293279522/",
+     "title": "Kabayel vs Hysa Predictions: Picking the winner, breaking down the fight",
+     "url": "https://www.badlefthook.com/boxing-predictions/120566/kabayel-vs-hysa-predictions-picking-winner-boxing-news-2026",
+     "source": "Bad Left Hook"
+    }
+   ]
+  },
+  {
+   "query": "unt football",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "UNT falls in heartbreaker at Tulane after losing third QB this season",
+     "url": "https://www.dallasnews.com/sports/college-sports/sports/unt-mean-green/article/unt-tulane-chris-jimerson-injury-college-football-22543402.php",
+     "source": "Dallas News"
+    }
+   ]
+  },
+  {
+   "query": "lightning vs panthers",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Tampa Bay Lightning vs Florida Panthers Prediction, Picks & Odds | 28 Nov 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/tampa-bay-lightning-vs-florida-panthers-prediction-odds-2026-11-28/",
+     "source": "Sportsgambler"
+    }
+   ]
+  },
+  {
+   "query": "big ten football standings",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Day After Thoughts: Iowa Undoubtedly Has Earned A College Football Playoff Spot",
+     "url": "https://247sports.com/college/iowa/article/day-after-thoughts-iowa-undoubtedly-has-earned-a-college-football-playoff-spot-293452897/",
      "source": "247Sports"
-    }
-   ]
-  },
-  {
-   "query": "crown jewel 2026",
-   "traffic": "500+",
-   "news": []
-  },
-  {
-   "query": "ronald reagan washington national airport",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "2 American Airlines flights bound for Dallas, Chicago clip wings at DCA",
-     "url": "https://wjla.com/news/local/dc-flights-american-airlines-clip-wings-thanksgiving-black-friday-washington-arlington-va-travel-dallas-chicago-dfw-ord-injuries-faa-damage-pilot-audio-national-airport-taxiway-runway",
-     "source": "WJLA"
-    }
-   ]
-  },
-  {
-   "query": "andrew wiggins",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Andrew Wiggins News: Good to go Friday",
-     "url": "https://www.rotowire.com/basketball/headlines/andrew-wiggins-news-good-to-go-friday-541154",
-     "source": "RotoWire"
-    }
-   ]
-  },
-  {
-   "query": "landry shamet",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "NYK start Brunson, Bridges, Shamet, Hart, Drummond",
-     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-21/nyk-start-brunson-bridges-shamet-hart-drummond",
-     "source": "NBC Sports"
-    }
-   ]
-  },
-  {
-   "query": "oba femi",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "WWE Rumors on The Rock's Return & Oba Femi Backstage Heat, Trick Williams Talks Gunther 'Punishment'",
-     "url": "https://bleacherreport.com/articles/25536536-wwe-rumors-rocks-return-oba-femi-backstage-heat-trick-williams-talks-gunther-punishment",
-     "source": "Bleacher Report"
-    }
-   ]
-  },
-  {
-   "query": "smackdown",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "WWE SmackDown Tonight Is Pre-Taped \u2014 Here Are the Spoilers",
-     "url": "https://sports.yahoo.com/wrestling/articles/wwe-smackdown-tonight-pre-taped-153120262.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "query": "michael douglas",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Michael Douglas Reveals Family Struggles and Cameron's Recovery",
-     "url": "https://suaragarut.id/en/michael-douglas-family-struggles",
-     "source": "SuaraGarut.ID"
     }
    ]
   }
