@@ -1,103 +1,114 @@
 {
- "ts": 1795906040.7482362,
- "updated": "2026-11-28 22:47 UTC",
+ "ts": 1796003105.4019954,
+ "updated": "2026-11-30 01:45 UTC",
  "google_trends": [
   {
-   "query": "concacaf w championship",
+   "query": "maxx crosby",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "The Cleveland Browns Face a Protection Test Their Quarterback Can't Ignore",
+     "url": "https://www.aol.com/articles/cleveland-browns-face-protection-test-015209000.html",
+     "source": "AOL.com"
+    }
+   ]
+  },
+  {
+   "query": "scottie barnes",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Scottie Barnes News: Explodes for 34 points Friday",
+     "url": "https://www.rotowire.com/basketball/headlines/scottie-barnes-news-explodes-for-34-points-friday-541285",
+     "source": "RotoWire"
+    }
+   ]
+  },
+  {
+   "query": "luis romo",
    "traffic": "500+",
    "news": [
     {
-     "title": "Canada earns a spot at the 2027 Women's World Cup with a 4-0 qualifying victory over Panama",
-     "url": "https://www.wral.com/news/ap/993b8-canada-earns-a-spot-at-the-2027-womens-world-cup-with-a-4-0-qualifying-victory-over-panama/",
-     "source": "WRAL"
+     "title": "Luis Romo cambia los planes de Milito: Jos\u00e9 Castillo ser\u00eda el sacrificado ante Pachuca",
+     "url": "https://www.somoschivas.com.mx/noticias-chivas/luis-romo-cambia-los-planes-de-milito-jose-castillo-seria-el-sacrificado-ante-pachuca-20261129.html",
+     "source": "Somos Chivas"
     }
    ]
   },
   {
-   "query": "kansas vs oklahoma st",
-   "traffic": "5000+",
-   "news": [
-    {
-     "title": "Live Game Thread & Updates for Kansas Football vs. Oklahoma State in Regular-Season Finale",
-     "url": "https://www.si.com/college/kansas/football/live-game-thread-updates-for-kansas-football-vs-oklahoma-state-regular-season-finale",
-     "source": "Sports Illustrated"
-    }
-   ]
-  },
-  {
-   "query": "alex vesia",
-   "traffic": "5000+",
-   "news": [
-    {
-     "title": "Dodgers notes: Alex Vesia, Shohei Ohtani, Royce Lewis",
-     "url": "https://www.truebluela.com/los-angeles-dodgers-news-notes/128262/dodgers-alex-vesia-yankees-shohei-ohtani-royce-lewis-charlie-barnes-braves-matt-sauer-astros",
-     "source": "True Blue LA"
-    }
-   ]
-  },
-  {
-   "query": "boise state vs co state",
-   "traffic": "5000+",
-   "news": [
-    {
-     "title": "Where to watch Boise State vs CSU today: Time, TV channel for Week 13",
-     "url": "https://www.coloradoan.com/story/sports/csu/football/2026/11/28/boise-state-colorado-state-pac-12-football-channel-today-time-tv-schedule-streaming-info/92946596007/",
-     "source": "The Coloradoan"
-    }
-   ]
-  },
-  {
-   "query": "nets vs hornets",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "How to watch Nets vs. Hornets: TV channel and streaming options for November 28",
-     "url": "https://www.nytimes.com/athletic/7818989/2026/11/28/nets-vs-hornets-stream-how-to-watch-nov-28/",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "query": "agit kabayel",
+   "query": "jordan poole",
    "traffic": "500+",
    "news": [
     {
-     "title": "Kabayel vs Hysa Predictions: Picking the winner, breaking down the fight",
-     "url": "https://www.badlefthook.com/boxing-predictions/120566/kabayel-vs-hysa-predictions-picking-winner-boxing-news-2026",
-     "source": "Bad Left Hook"
+     "title": "Jordan Poole connects from behind the arc",
+     "url": "https://www.nba.com/watch/video/jordan-poole-connects-from-behind-the-arc-3",
+     "source": "NBA.com"
     }
    ]
   },
   {
-   "query": "unt football",
+   "query": "mason graham",
    "traffic": "500+",
    "news": [
     {
-     "title": "UNT falls in heartbreaker at Tulane after losing third QB this season",
-     "url": "https://www.dallasnews.com/sports/college-sports/sports/unt-mean-green/article/unt-tulane-chris-jimerson-injury-college-football-22543402.php",
-     "source": "Dallas News"
+     "title": "Browns Star on Notice in Week 12 After Injury",
+     "url": "https://heavy.com/sports/nfl/cleveland-browns/seeking-standard-in-week-12-after-injury/",
+     "source": "Heavy.com"
     }
    ]
   },
   {
-   "query": "lightning vs panthers",
-   "traffic": "2000+",
+   "query": "todd monken",
+   "traffic": "500+",
    "news": [
     {
-     "title": "Tampa Bay Lightning vs Florida Panthers Prediction, Picks & Odds | 28 Nov 2026",
-     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/tampa-bay-lightning-vs-florida-panthers-prediction-odds-2026-11-28/",
-     "source": "Sportsgambler"
+     "title": "Mike Tomlin Sends Strong Message to Browns Ahead of SNF",
+     "url": "https://heavy.com/sports/nfl/cleveland-browns/mike-tomlin-sends-strong-message-snf/",
+     "source": "Heavy.com"
     }
    ]
   },
   {
-   "query": "big ten football standings",
+   "query": "deshaun watson",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "Browns TE Makes Strong Award Case For Deshaun Watson",
+     "url": "https://www.brownsnation.com/browns-te-makes-strong-award-case-for-deshaun-watson/",
+     "source": "Browns Nation"
+    }
+   ]
+  },
+  {
+   "query": "jared verse",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "These 2 Browns Players' Performances Will Be the Difference Maker in Week 12",
+     "url": "https://ca.sports.yahoo.com/news/2-browns-players-performances-difference-220002265.html",
+     "source": "Yahoo"
+    }
+   ]
+  },
+  {
+   "query": "carson schwesinger",
    "traffic": "2000+",
    "news": [
     {
-     "title": "Day After Thoughts: Iowa Undoubtedly Has Earned A College Football Playoff Spot",
-     "url": "https://247sports.com/college/iowa/article/day-after-thoughts-iowa-undoubtedly-has-earned-a-college-football-playoff-spot-293452897/",
-     "source": "247Sports"
+     "title": "NBC avoids Deshaun Watson in Thanksgiving SNF promo",
+     "url": "https://awfulannouncing.com/nfl/nbc-avoids-deshaun-watson-thanksgiving-promo.html",
+     "source": "Awful Announcing"
+    }
+   ]
+  },
+  {
+   "query": "grant delpit",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Steelers Fans Show Up To Black Friday Game vs. Broncos With Absolutely Savage Signs Mocking Mike McCarthy [VIDEO]",
+     "url": "https://www.newsbreak.com/total-pro-sports-313944020/5034020496922-steelers-fans-show-up-to-black-friday-game-vs-broncos-with-absolutely-savage-signs-mocking-mike-mccarthy-video",
+     "source": "NewsBreak: Local News & Alerts"
     }
    ]
   }
