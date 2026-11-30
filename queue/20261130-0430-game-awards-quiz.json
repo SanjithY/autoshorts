@@ -1,0 +1,101 @@
+{
+ "format": "quiz",
+ "post_after": "2026-11-30T04:26",
+ "kicker": "Game Awards · quiz",
+ "title": "Can you pass this Game Awards 2026 quiz? 🏆 #gaming #shorts",
+ "description": "The winners get revealed live on December 10 in Los Angeles. Who's your pick out of the six GOTY nominees? Info from Push Square, Wikipedia (The Game Awards 2026, TGA FAQ), Engadget and Game Informer.",
+ "hashtags": [
+  "#thegameawards",
+  "#gaming",
+  "#gta6",
+  "#zelda",
+  "#shorts"
+ ],
+ "theme": "gaming",
+ "topic_key": "gta6",
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Game Awards quiz",
+   "highlight": [
+    "quiz"
+   ],
+   "say": "Three Game Awards questions. The last one is a surprise."
+  },
+  {
+   "type": "quiz_q",
+   "question": "Most Game Awards 2026 nominations?",
+   "options": [
+    "GTA 6",
+    "RE Requiem",
+    "Control Resonant"
+   ],
+   "answer": 0,
+   "say": "Which game leads this year's Game Awards nominations?"
+  },
+  {
+   "type": "quiz_a",
+   "question": "Most Game Awards 2026 nominations?",
+   "options": [
+    "GTA 6",
+    "RE Requiem",
+    "Control Resonant"
+   ],
+   "answer": 0,
+   "say": "GTA 6, with eight nominations. Just weeks after launch."
+  },
+  {
+   "type": "quiz_q",
+   "question": "Which 1998 classic is up for GOTY?",
+   "options": [
+    "Half-Life",
+    "Ocarina of Time",
+    "Metal Gear Solid"
+   ],
+   "answer": 1,
+   "say": "Which nineteen ninety eight game is up for Game of the Year?"
+  },
+  {
+   "type": "quiz_a",
+   "question": "Which 1998 classic is up for GOTY?",
+   "options": [
+    "Half-Life",
+    "Ocarina of Time",
+    "Metal Gear Solid"
+   ],
+   "answer": 1,
+   "say": "Ocarina of Time. Its Switch 2 remake came out November fifth."
+  },
+  {
+   "type": "quiz_q",
+   "question": "How much of the vote is the jury?",
+   "options": [
+    "50%",
+    "75%",
+    "90%"
+   ],
+   "answer": 2,
+   "say": "How much of the final result comes from the jury, not fans?"
+  },
+  {
+   "type": "quiz_a",
+   "question": "How much of the vote is the jury?",
+   "options": [
+    "50%",
+    "75%",
+    "90%"
+   ],
+   "answer": 2,
+   "say": "Ninety percent. Fan votes only count for ten."
+  },
+  {
+   "type": "outro",
+   "text": "What's your score?",
+   "cta": "Comment it",
+   "highlight": [
+    "score"
+   ],
+   "say": "How many did you get? And who should win?"
+  }
+ ]
+}
