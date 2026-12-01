@@ -1,0 +1,156 @@
+{
+ "format": "stickman",
+ "post_after": "2026-12-01T04:24",
+ "kicker": "True story",
+ "theme": "story",
+ "topic_key": "stories",
+ "title": "He tied 42 balloons to a lawn chair. It went too well 🎈 #shorts",
+ "description": "Ever wanted to just float away? In July 1982, Larry Walters actually did it, and his chair now sits in the Smithsonian's National Air and Space Museum. Info from Guinness World Records, the Smithsonian and Wikipedia.",
+ "hashtags": ["#truestory", "#history", "#aviation", "#crazystory", "#shorts"],
+ "scenes": [
+  {
+   "type": "stick",
+   "setting": "city_day",
+   "title": "LAWN CHAIR FLIGHT",
+   "speaker": "a",
+   "fx": ["speed_lines"],
+   "camera": "zoom_in",
+   "actors": [
+    {"id": "a", "x": 0.45, "color": "#ff8a00", "hat": "cap", "outfit": "shirt",
+     "do": [
+      {"at": 0, "action": "sit", "face": "happy"},
+      {"at": 1.0, "action": "wave", "face": "happy"},
+      {"at": 2.0, "action": "shocked", "face": "shock", "icon": "!"}
+     ]}
+   ],
+   "say": "A man flew a lawn chair sixteen thousand feet up."
+  },
+  {
+   "type": "stick",
+   "setting": "city_day",
+   "speaker": "a",
+   "bubble": {"actor": "a", "text": "MORE BALLOONS!", "at": 1.4},
+   "actors": [
+    {"id": "a", "x": 0.2, "color": "#ff8a00", "hat": "cap", "outfit": "shirt",
+     "do": [
+      {"at": 0, "action": "walk", "to": 0.45},
+      {"at": 1.2, "action": "think", "icon": "idea"},
+      {"at": 2.4, "action": "celebrate", "face": "happy"}
+     ]}
+   ],
+   "say": "In July nineteen eighty two, Larry Walters tied forty two weather balloons to his lawn chair."
+  },
+  {
+   "type": "stick",
+   "setting": "city_day",
+   "speaker": "a",
+   "actors": [
+    {"id": "a", "x": 0.45, "color": "#ff8a00", "hat": "cap", "outfit": "shirt",
+     "do": [
+      {"at": 0, "action": "explain", "face": "smug"},
+      {"at": 1.3, "action": "point"},
+      {"at": 2.5, "action": "nod", "face": "happy"}
+     ]}
+   ],
+   "say": "The plan: drift over the desert, then pop balloons with a pellet gun."
+  },
+  {
+   "type": "stick",
+   "setting": "city_day",
+   "speaker": "a",
+   "fx": ["speed_lines", "exclaim"],
+   "camera": "shake",
+   "bubble": {"actor": "a", "text": "UH OH", "at": 1.0},
+   "actors": [
+    {"id": "a", "x": 0.45, "color": "#ff8a00", "hat": "cap", "outfit": "shirt",
+     "do": [
+      {"at": 0, "action": "sit", "face": "happy"},
+      {"at": 0.8, "action": "jump", "face": "shock"},
+      {"at": 2.0, "action": "shocked", "face": "shock", "icon": "sweat"}
+     ]}
+   ],
+   "say": "But his tether rope snapped, and he shot way past his plan."
+  },
+  {
+   "type": "stick",
+   "setting": "void",
+   "speaker": "b",
+   "bubble": {"actor": "b", "text": "A GUY IN A CHAIR?!", "at": 0.8},
+   "actors": [
+    {"id": "b", "x": 0.3, "color": "#2e7dff", "hat": "headset", "outfit": "uniform",
+     "do": [
+      {"at": 0, "action": "look", "face": "neutral"},
+      {"at": 0.9, "action": "shocked", "face": "shock", "icon": "?"},
+      {"at": 2.2, "action": "phone", "face": "shock"}
+     ]},
+    {"id": "a", "x": 0.75, "color": "#ff8a00", "hat": "cap", "outfit": "shirt",
+     "do": [
+      {"at": 0, "action": "sit", "face": "neutral"},
+      {"at": 1.6, "action": "wave", "face": "happy"}
+     ]}
+   ],
+   "say": "Near Los Angeles, airline pilots spotted him and reported it."
+  },
+  {
+   "type": "stick",
+   "setting": "void",
+   "speaker": "a",
+   "fx": ["impact"],
+   "actors": [
+    {"id": "a", "x": 0.5, "color": "#ff8a00", "hat": "cap", "outfit": "shirt",
+     "do": [
+      {"at": 0, "action": "throw", "face": "smug"},
+      {"at": 1.2, "action": "celebrate", "face": "happy"},
+      {"at": 2.2, "action": "shocked", "face": "shock", "icon": "!"},
+      {"at": 3.0, "action": "facepalm", "face": "sad"}
+     ]}
+   ],
+   "say": "He shot a few balloons to sink. Then he dropped the gun."
+  },
+  {
+   "type": "stick",
+   "setting": "city_day",
+   "speaker": "a",
+   "fx": ["impact", "sweat"],
+   "camera": "punch",
+   "actors": [
+    {"id": "a", "x": 0.5, "color": "#ff8a00", "hat": "cap", "outfit": "shirt",
+     "do": [
+      {"at": 0, "action": "fall", "face": "shock"},
+      {"at": 1.4, "action": "shrug", "face": "neutral"},
+      {"at": 2.6, "action": "walk", "to": 0.75, "face": "happy"}
+     ]}
+   ],
+   "say": "He came down tangled in power lines in Long Beach, and walked away unhurt."
+  },
+  {
+   "type": "stick",
+   "setting": "stage",
+   "speaker": "a",
+   "fx": ["confetti"],
+   "actors": [
+    {"id": "a", "x": 0.5, "color": "#ff8a00", "hat": "cap", "outfit": "shirt", "prop": "money",
+     "do": [
+      {"at": 0, "action": "count_money", "face": "sad"},
+      {"at": 1.6, "action": "celebrate", "face": "happy"},
+      {"at": 2.8, "action": "bow"}
+     ]}
+   ],
+   "say": "The FAA fined him fifteen hundred dollars. His chair now sits in the Smithsonian."
+  },
+  {
+   "type": "stick",
+   "setting": "city_day",
+   "speaker": "a",
+   "actors": [
+    {"id": "a", "x": 0.5, "color": "#ff8a00", "hat": "cap", "outfit": "shirt",
+     "do": [
+      {"at": 0, "action": "look"},
+      {"at": 1.0, "action": "shrug", "face": "happy"},
+      {"at": 2.0, "action": "point"}
+     ]}
+   ],
+   "say": "Would you have taken that flight?"
+  }
+ ]
+}
