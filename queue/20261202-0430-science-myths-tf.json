@@ -1,0 +1,75 @@
+{
+ "format": "myth_or_fact",
+ "post_after": "2026-12-02T04:24",
+ "kicker": "Science · true or false",
+ "theme": "space",
+ "stock_query": "earth from space",
+ "title": "One of these science 'facts' is fake. Which? 🧠 #shorts",
+ "description": "Bonus: Venus also spins backwards, so the Sun rises in the west there. Did you get both? Read more: NASA Space Place, NASA History, Britannica, Snopes.",
+ "hashtags": [
+  "#science",
+  "#space",
+  "#trueorfalse",
+  "#funfacts",
+  "#shorts"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "One is FAKE",
+   "highlight": [
+    "FAKE"
+   ],
+   "say": "Two famous science facts. Only one of them is real."
+  },
+  {
+   "type": "quiz_q",
+   "question": "You can see the Great Wall from space",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 1,
+   "say": "You can see the Great Wall of China from space with your own eyes. True or false?"
+  },
+  {
+   "type": "quiz_a",
+   "question": "You can see the Great Wall from space",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 1,
+   "say": "False. NASA says it's mostly invisible from orbit. China's first astronaut couldn't spot it."
+  },
+  {
+   "type": "quiz_q",
+   "question": "A day on Venus is longer than its year",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "say": "A day on Venus is longer than a year on Venus. True or false?"
+  },
+  {
+   "type": "quiz_a",
+   "question": "A day on Venus is longer than its year",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "say": "True! One spin takes two hundred forty three Earth days. One trip around the Sun, just two hundred twenty five."
+  },
+  {
+   "type": "outro",
+   "text": "Did you get both?",
+   "cta": "Comment below",
+   "highlight": [
+    "both"
+   ],
+   "say": "Be honest. Did you get both right?"
+  }
+ ]
+}
