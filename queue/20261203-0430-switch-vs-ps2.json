@@ -1,0 +1,59 @@
+{
+ "format": "versus",
+ "post_after": "2026-12-03T04:25",
+ "kicker": "Console wars · all-time record",
+ "theme": "gaming",
+ "stock_query": "retro video game console",
+ "title": "The Switch is 2.8M consoles away from beating the PS2 🎮 #shorts",
+ "description": "A 26-year-old record is still standing, but only just. Team PlayStation or team Nintendo? Numbers: Nintendo's Sept 30, 2026 sales report (via Gematsu), Sony's PS2 total, and Wikipedia's best-selling console list.",
+ "hashtags": ["#nintendoswitch", "#ps2", "#gaming", "#consolewars", "#shorts"],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "Switch vs PS2: SO close",
+   "highlight": ["SO", "close"],
+   "say": "The Nintendo Switch is chasing a twenty six year old record."
+  },
+  {
+   "type": "versus",
+   "left": "PS2",
+   "right": "Switch",
+   "rows": [
+    {"label": "Launched", "l": "2000", "r": "2017"},
+    {"label": "Consoles sold", "l": "160M", "r": "157.2M"},
+    {"label": "Top game", "l": "GTA SA", "r": "MK8 Deluxe"}
+   ],
+   "say": "Sony says the PlayStation 2 sold about one hundred sixty million consoles. The Switch? One hundred fifty seven point two million."
+  },
+  {
+   "type": "stat",
+   "value": 2.8,
+   "decimals": 1,
+   "suffix": "M",
+   "label": "consoles to go",
+   "sub": "as of Sept 30, 2026",
+   "say": "That leaves a gap of about two point eight million."
+  },
+  {
+   "type": "text",
+   "text": "Switch 2 is slowing it down",
+   "highlight": ["Switch 2"],
+   "sub": "0.61M sold last quarter",
+   "say": "But the Switch 2 is stealing its thunder. The original sold just six hundred ten thousand last quarter."
+  },
+  {
+   "type": "text",
+   "text": "GTA carried the PS2",
+   "highlight": ["GTA"],
+   "sub": "San Andreas: 17M+ copies",
+   "say": "And the PS2's best-selling game ever? GTA San Andreas, with over seventeen million copies."
+  },
+  {
+   "type": "outro",
+   "text": "Will Switch ever catch it?",
+   "cta": "Vote below",
+   "highlight": ["catch"],
+   "say": "So will the Switch ever catch the PS2? Yes or no?"
+  }
+ ]
+}
