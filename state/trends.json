@@ -1,103 +1,114 @@
 {
- "ts": 1796177315.0131404,
- "updated": "2026-12-02 02:08 UTC",
+ "ts": 1796266714.505104,
+ "updated": "2026-12-03 02:58 UTC",
  "google_trends": [
   {
-   "query": "alfonso ribeiro",
+   "query": "timberwolves vs clippers",
+   "traffic": "10000+",
+   "news": [
+    {
+     "title": "New $25 Polymarket promo code \u201cOREGON\u201d enhanced for Timberwolves-Clippers",
+     "url": "https://www.oregonlive.com/betting/2026/12/new-25-polymarket-promo-code-oregon-enhanced-for-timberwolves-clippers.html",
+     "source": "OregonLive.com"
+    }
+   ]
+  },
+  {
+   "query": "cruz azul",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "Toluca v Cruz Azul Odds",
+     "url": "https://sportsbook.fanduel.com/soccer/mexican-liga-mx/toluca-v-cruz-azul-36382515",
+     "source": "FanDuel Sportsbook"
+    }
+   ]
+  },
+  {
+   "query": "alabama basketball",
    "traffic": "2000+",
    "news": [
     {
-     "title": "Is Dancing With The Stars Rigged? These Contestants Think So",
-     "url": "https://www.yahoo.com/entertainment/videos/dancing-stars-rigged-contestants-think-153000750.html",
-     "source": "Yahoo"
+     "title": "Alabama gets second chance against Miami amid nonconference gauntlet",
+     "url": "https://www.al.com/alabamabasketball/2026/12/alabama-gets-second-chance-against-miami-with-even-tougher-games-ahead.html",
+     "source": "AL.com"
     }
    ]
   },
   {
-   "query": "stars vs kraken",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "How to watch Stars vs. Kraken: TV channel and streaming options for December 1",
-     "url": "https://www.nytimes.com/athletic/7828527/2026/12/01/stars-vs-kraken-stream-how-to-watch-dec-1/",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "query": "vj edgecombe",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Sixers have a backup center problem. They need to solve it at whatever the cost. | David Murphy",
-     "url": "https://www.inquirer.com/sixers/sixers-joel-embiid-backup-center-blazers-20261124.html",
-     "source": "Inquirer.com"
-    }
-   ]
-  },
-  {
-   "query": "kaden henderson",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Notre Dame flips 5-star LB Kaden Henderson from Texas A&M",
-     "url": "https://sports.yahoo.com/college-football/articles/notre-dame-flips-5-star-014114000.html",
-     "source": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "query": "cam spencer",
+   "query": "houston dynamo vs san jose",
    "traffic": "1000+",
    "news": [
     {
-     "title": "LeBron makes first visit to Memphis with 76ers: Preview, Starters, Injuries, How to Watch",
-     "url": "https://sports.yahoo.com/nba/articles/lebron-makes-first-visit-memphis-205416055.html",
-     "source": "Yahoo Sports"
+     "title": "'It's a hurdle we needed to jump over' \u2013 Olsen lauds Houston's resilience",
+     "url": "https://www.beinsports.com/en-nz/football/mls/articles/its-a-hurdle-we-needed-to-jump-over--olsen-lauds-houstons-resilience-2026-12-02",
+     "source": "beIN SPORTS"
     }
    ]
   },
   {
-   "query": "nasa great lakes fireball report",
+   "query": "detenci\u00f3n",
    "traffic": "500+",
    "news": [
     {
-     "title": "NASA expert confirms flash of green light over Michigan was a meteor",
-     "url": "https://www.wzzm13.com/article/tech/science/nasa-expert-confirms-flash-of-green-light-over-michigan-was-meteor/69-33baf421-88b4-4cfe-b989-f35042753651",
-     "source": "WZZM13.com"
+     "title": "Inmigrantes en centro detenci\u00f3n Delaney Hall demandan a ICE por \"condiciones inhumanas\"",
+     "url": "https://es-us.finanzas.yahoo.com/noticias/inmigrantes-centro-detenci%C3%B3n-delaney-hall-171041131.html",
+     "source": "Yahoo Finanzas"
     }
    ]
   },
   {
-   "query": "philadelphia eagles news",
+   "query": "louisville vs texas",
    "traffic": "1000+",
    "news": [
     {
-     "title": "Elijah Mitchell: Released from PS",
-     "url": "https://www.cbssports.com/fantasy/football/news/elijah-mitchell-released-from-ps/",
-     "source": "CBS Sports"
+     "title": "What CardinalAuthority Saw From Louisville's Loss to Texas",
+     "url": "https://247sports.com/college/louisville/article/what-cardinalauthority-saw-from-louisvilles-loss-to-texas--293753831/",
+     "source": "247Sports"
     }
    ]
   },
   {
-   "query": "josh giddey",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Josh Giddey sits out Bulls' game vs. Pacers after waking up with sore ankle",
-     "url": "https://chicago.suntimes.com/bulls/2026/11/28/josh-giddey-chicago-bulls-caleb-wilson-norman-powell-nba-cup-schedule",
-     "source": "Chicago Sun-Times"
-    }
-   ]
-  },
-  {
-   "query": "jalen johnson",
+   "query": "neymar",
    "traffic": "500+",
    "news": [
     {
-     "title": "Dyson Daniels nets 17 points in win over Knicks",
-     "url": "https://www.fantasypros.com/nba/news/623656/dyson-daniels-nets-17-points-win-over-knicks.php",
-     "source": "FantasyPros"
+     "title": "Neymar carga contra el Barcelona, Ancelotti y Mbapp\u00e9: \u201cVi actitudes...\u201d",
+     "url": "https://as.com/futbol/internacional/neymar-carga-contra-el-barcelona-ancelotti-y-mbappe-vi-actitudes-f202612-n/",
+     "source": "Diario AS"
+    }
+   ]
+  },
+  {
+   "query": "daniss jenkins",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Pistons vs Grizzlies Discussion: Game Time, TV, Odds, and More",
+     "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51647/pistons-vs-grizzlies-discussion-game-time-tv-odds-and-more",
+     "source": "Detroit Bad Boys"
+    }
+   ]
+  },
+  {
+   "query": "ncaa basketball rankings",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Texas Division 1 College Basketball Top 10 Initial Power Ranking",
+     "url": "https://www.si.com/college/smu/men-s-basketball/texas-division-1-college-basketball-top-10-initial-power-ranking",
+     "source": "Sports Illustrated"
+    }
+   ]
+  },
+  {
+   "query": "inundaci\u00f3n",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Fotos: Da\u00f1os causados \u200b\u200bpor la tormenta en todo el condado de San Diego y Tijuana",
+     "url": "https://www.kpbs.org/news/fotos-danos-causados-por-la-tormenta-en-todo-el-condado-de-san-diego-y-tijuana",
+     "source": "KPBS"
     }
    ]
   }
