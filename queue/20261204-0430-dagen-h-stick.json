@@ -1,0 +1,126 @@
+{
+ "format": "stickman",
+ "post_after": "2026-12-04T04:24",
+ "kicker": "True story",
+ "theme": "story",
+ "topic_key": "stories",
+ "title": "A whole country switched sides of the road. Overnight 🚗 #shorts",
+ "description": "They called it Dagen H, or 'H Day'. Swedes even had reminder signs reading 3.9 1967 for months beforehand. Read more on Wikipedia, Mental Floss and 99% Invisible.",
+ "hashtags": ["#history", "#sweden", "#didyouknow", "#cars", "#shorts"],
+ "stock_query": "stockholm traffic",
+ "scenes": [
+  {
+   "type": "stick",
+   "setting": "city_night",
+   "title": "SWAP SIDES. NOW.",
+   "speaker": "a",
+   "fx": ["speed_lines"],
+   "camera": "zoom_in",
+   "props": [{"kind": "car", "x": 1.2, "move_to": 0.65, "move_time": 1.5, "color": "#2e7dff"}],
+   "actors": [
+    {"id": "a", "x": 0.3, "color": "#ffd400", "hat": "cap", "outfit": "hoodie",
+     "do": [
+      {"at": 0, "action": "walk", "to": 0.35, "face": "neutral"},
+      {"at": 1.2, "action": "look", "face": "neutral"},
+      {"at": 2.2, "action": "shocked", "face": "shock", "icon": "!"}
+     ]}
+   ],
+   "say": "One morning in 1967, an entire country switched sides of the road."
+  },
+  {
+   "type": "stick",
+   "setting": "city_day",
+   "speaker": "a",
+   "bubble": {"actor": "a", "text": "WRONG SIDE?!", "at": 1.3},
+   "props": [{"kind": "car", "x": -0.3, "move_to": 0.4, "move_time": 1.4, "color": "#ff2e63"}],
+   "actors": [
+    {"id": "a", "x": 0.75, "color": "#ffd400", "hat": "cap", "outfit": "hoodie",
+     "do": [
+      {"at": 0, "action": "point", "face": "neutral"},
+      {"at": 1.2, "action": "think", "icon": "?"},
+      {"at": 2.4, "action": "facepalm", "face": "sad"}
+     ]}
+   ],
+   "say": "Sweden drove on the left. But most Swedish cars had the steering wheel on the left too."
+  },
+  {
+   "type": "stick",
+   "setting": "town",
+   "speaker": "a",
+   "props": [{"kind": "sign", "x": 0.7, "text": "KEEP LEFT: 83%", "color": "#ff2e63"}],
+   "actors": [
+    {"id": "a", "x": 0.3, "color": "#ffd400", "hat": "cap", "outfit": "hoodie",
+     "do": [
+      {"at": 0, "action": "explain", "face": "happy"},
+      {"at": 1.4, "action": "celebrate", "face": "happy"},
+      {"at": 2.6, "action": "shocked", "face": "shock", "icon": "!"}
+     ]}
+   ],
+   "say": "In 1955, eighty three percent voted to keep driving on the left. The switch happened anyway."
+  },
+  {
+   "type": "stick",
+   "setting": "city_night",
+   "speaker": "b",
+   "fx": ["police_lights"],
+   "bubble": {"actor": "b", "text": "EVERYONE STOP!", "at": 0.5},
+   "props": [{"kind": "car", "x": 0.75, "color": "#2e7dff"}],
+   "actors": [
+    {"id": "b", "x": 0.3, "color": "#00c2a8", "hat": "police", "outfit": "uniform",
+     "do": [
+      {"at": 0, "action": "wave", "face": "angry"},
+      {"at": 1.4, "action": "point", "face": "neutral"},
+      {"at": 2.6, "action": "nod", "face": "smug"}
+     ]}
+   ],
+   "say": "On September third, at four fifty a.m., every vehicle stopped and carefully moved to the right."
+  },
+  {
+   "type": "stick",
+   "setting": "city_day",
+   "speaker": "a",
+   "fx": ["confetti"],
+   "props": [{"kind": "sign", "x": 0.2, "text": "KEEP RIGHT", "color": "#00c2a8"},
+             {"kind": "car", "x": -0.3, "move_to": 1.3, "move_time": 2.5, "color": "#2e7dff", "at": 0.6}],
+   "actors": [
+    {"id": "a", "x": 0.6, "color": "#ffd400", "hat": "cap", "outfit": "hoodie",
+     "do": [
+      {"at": 0, "action": "look", "face": "neutral"},
+      {"at": 1.2, "action": "celebrate", "face": "happy"},
+      {"at": 2.4, "action": "dance", "face": "happy", "icon": "music"}
+     ]}
+   ],
+   "say": "At five, traffic rolled again. About three hundred fifty thousand road signs had been changed."
+  },
+  {
+   "type": "stick",
+   "setting": "news_desk",
+   "speaker": "c",
+   "camera": "punch",
+   "props": [{"kind": "chart", "x": 0.72, "values": [10, 6, 10], "labels": ["Before", "After", "6 wks"]}],
+   "actors": [
+    {"id": "c", "x": 0.3, "color": "#b06cff", "hat": "glasses", "outfit": "suit",
+     "do": [
+      {"at": 0, "action": "explain", "face": "neutral"},
+      {"at": 1.3, "action": "shocked", "face": "shock", "icon": "!"},
+      {"at": 2.6, "action": "shrug", "face": "smug"}
+     ]}
+   ],
+   "say": "The twist? Accidents actually dropped. Insurance claims fell about forty percent... for roughly six weeks."
+  },
+  {
+   "type": "stick",
+   "setting": "city_day",
+   "speaker": "a",
+   "actors": [
+    {"id": "a", "x": 0.5, "color": "#ffd400", "hat": "cap", "outfit": "hoodie",
+     "do": [
+      {"at": 0, "action": "think", "icon": "idea"},
+      {"at": 1.0, "action": "shrug", "face": "happy"},
+      {"at": 2.0, "action": "point"}
+     ]}
+   ],
+   "say": "Could your country pull that off overnight?"
+  }
+ ]
+}
