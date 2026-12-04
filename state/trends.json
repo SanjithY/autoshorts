@@ -1,114 +1,108 @@
 {
- "ts": 1796266714.505104,
- "updated": "2026-12-03 02:58 UTC",
+ "ts": 1796351272.171277,
+ "updated": "2026-12-04 02:27 UTC",
  "google_trends": [
   {
-   "query": "timberwolves vs clippers",
-   "traffic": "10000+",
-   "news": [
-    {
-     "title": "New $25 Polymarket promo code \u201cOREGON\u201d enhanced for Timberwolves-Clippers",
-     "url": "https://www.oregonlive.com/betting/2026/12/new-25-polymarket-promo-code-oregon-enhanced-for-timberwolves-clippers.html",
-     "source": "OregonLive.com"
-    }
-   ]
-  },
-  {
-   "query": "cruz azul",
-   "traffic": "5000+",
-   "news": [
-    {
-     "title": "Toluca v Cruz Azul Odds",
-     "url": "https://sportsbook.fanduel.com/soccer/mexican-liga-mx/toluca-v-cruz-azul-36382515",
-     "source": "FanDuel Sportsbook"
-    }
-   ]
-  },
-  {
-   "query": "alabama basketball",
+   "query": "jazz vs trail blazers",
    "traffic": "2000+",
    "news": [
     {
-     "title": "Alabama gets second chance against Miami amid nonconference gauntlet",
-     "url": "https://www.al.com/alabamabasketball/2026/12/alabama-gets-second-chance-against-miami-with-even-tougher-games-ahead.html",
-     "source": "AL.com"
+     "title": "Utah Jazz vs Portland Trail Blazers Prediction, Picks & Odds | NBA Thursday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/utah-jazz-vs-portland-trail-blazers-prediction-odds-6019932/",
+     "source": "Sportsgambler"
     }
    ]
   },
   {
-   "query": "houston dynamo vs san jose",
+   "query": "taylor swift",
+   "traffic": "10000+",
+   "news": [
+    {
+     "title": "Is Taylor Swift at the Chiefs game? Status for 'TNF' vs. Rams",
+     "url": "https://www.usatoday.com/story/sports/nfl/chiefs/2026/12/03/is-taylor-swift-attending-chiefs-rams-thursday-night-football-game/93053757007/",
+     "source": "USA Today"
+    }
+   ]
+  },
+  {
+   "query": "myles garrett",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Can Browns pass rush show success vs. Joe Burrow wasn't just Myles Garrett?",
+     "url": "https://sports.yahoo.com/nfl/articles/browns-pass-rush-show-success-185917042.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "query": "wild vs kings",
    "traffic": "1000+",
    "news": [
     {
-     "title": "'It's a hurdle we needed to jump over' \u2013 Olsen lauds Houston's resilience",
-     "url": "https://www.beinsports.com/en-nz/football/mls/articles/its-a-hurdle-we-needed-to-jump-over--olsen-lauds-houstons-resilience-2026-12-02",
-     "source": "beIN SPORTS"
+     "title": "Wild Vs Kings Game Preview: Kings Look for 5th Straight Win",
+     "url": "https://sports.yahoo.com/nhl/articles/wild-vs-kings-game-preview-220553489.html",
+     "source": "Yahoo Sports"
     }
    ]
   },
   {
-   "query": "detenci\u00f3n",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Inmigrantes en centro detenci\u00f3n Delaney Hall demandan a ICE por \"condiciones inhumanas\"",
-     "url": "https://es-us.finanzas.yahoo.com/noticias/inmigrantes-centro-detenci%C3%B3n-delaney-hall-171041131.html",
-     "source": "Yahoo Finanzas"
-    }
-   ]
-  },
-  {
-   "query": "louisville vs texas",
+   "query": "klay thompson",
    "traffic": "1000+",
    "news": [
     {
-     "title": "What CardinalAuthority Saw From Louisville's Loss to Texas",
-     "url": "https://247sports.com/college/louisville/article/what-cardinalauthority-saw-from-louisvilles-loss-to-texas--293753831/",
-     "source": "247Sports"
+     "title": "Klay Thompson passes Ray Allen for third-most 3-pointers in NBA history",
+     "url": "https://www.nytimes.com/athletic/7829776/2026/12/03/klay-thompson-miami-heat-ray-allen-3-pointers/",
+     "source": "The New York Times"
     }
    ]
   },
   {
-   "query": "neymar",
-   "traffic": "500+",
+   "query": "mammoth vs golden knights",
+   "traffic": "1000+",
    "news": [
     {
-     "title": "Neymar carga contra el Barcelona, Ancelotti y Mbapp\u00e9: \u201cVi actitudes...\u201d",
-     "url": "https://as.com/futbol/internacional/neymar-carga-contra-el-barcelona-ancelotti-y-mbappe-vi-actitudes-f202612-n/",
-     "source": "Diario AS"
+     "title": "Utah Mammoth vs Vegas Golden Knights Prediction, Picks & Odds | 03 Dec 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/utah-mammoth-vs-vegas-golden-knights-prediction-odds-2026-12-03/",
+     "source": "Sportsgambler"
     }
    ]
   },
   {
-   "query": "daniss jenkins",
-   "traffic": "500+",
+   "query": "klare rams",
+   "traffic": "200+",
+   "news": []
+  },
+  {
+   "query": "hannah hidalgo",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Pistons vs Grizzlies Discussion: Game Time, TV, Odds, and More",
-     "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51647/pistons-vs-grizzlies-discussion-game-time-tv-odds-and-more",
-     "source": "Detroit Bad Boys"
+     "title": "Hidalgo Tabbed A USBWA National Player Of The Week",
+     "url": "https://fightingirish.com/news/2026/12/01/hidalgo-tabbed-a-usbwa-national-player-of-the-week",
+     "source": "Notre Dame Fighting Irish"
     }
    ]
   },
   {
-   "query": "ncaa basketball rankings",
-   "traffic": "500+",
+   "query": "jon bernthal",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Texas Division 1 College Basketball Top 10 Initial Power Ranking",
-     "url": "https://www.si.com/college/smu/men-s-basketball/texas-division-1-college-basketball-top-10-initial-power-ranking",
-     "source": "Sports Illustrated"
+     "title": "Jon Bernthal's 6-Part Netflix Thriller Officially Crowned One of the Biggest Series of the Year",
+     "url": "https://movieweb.com/his-hers-bernthal-streaming-netflix-hit-2026/",
+     "source": "MovieWeb"
     }
    ]
   },
   {
-   "query": "inundaci\u00f3n",
-   "traffic": "500+",
+   "query": "dakota johnson",
+   "traffic": "5000+",
    "news": [
     {
-     "title": "Fotos: Da\u00f1os causados \u200b\u200bpor la tormenta en todo el condado de San Diego y Tijuana",
-     "url": "https://www.kpbs.org/news/fotos-danos-causados-por-la-tormenta-en-todo-el-condado-de-san-diego-y-tijuana",
-     "source": "KPBS"
+     "title": "Dakota Johnson\u2019s Date Night Style Takes Sheer to Another Level",
+     "url": "https://www.vogue.com/article/dakota-johnson-sheer-naked-dressing-date-night",
+     "source": "Vogue"
     }
    ]
   }
