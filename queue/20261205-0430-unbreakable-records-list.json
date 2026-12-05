@@ -1,0 +1,20 @@
+{
+ "format": "top_list",
+ "post_after": "2026-12-05T04:24",
+ "kicker": "Sports · unbreakable records",
+ "theme": "sports",
+ "topic_key": "sports",
+ "stock_query": "stadium crowd lights",
+ "title": "3 sports records that look impossible to break 🏆 #shorts",
+ "description": "Bam Adebayo's 83 last March was the closest anyone has come to Wilt in 64 years, and it still wasn't close. Which one would you bet on falling? Info from NBA.com, theScore, NPR, CBS Sports and SABR.",
+ "hashtags": ["#sports", "#records", "#nba", "#nhl", "#mlb", "#shorts"],
+ "scenes": [
+  {"type": "hook", "text": "Records nobody can touch", "highlight": ["nobody"], "say": "These three sports records might never be broken."},
+  {"type": "list_item", "n": 3, "text": "2,632 games straight", "highlight": ["2,632"], "say": "Number three. Cal Ripken played two thousand six hundred thirty two baseball games in a row. No days off for sixteen years."},
+  {"type": "list_item", "n": 2, "text": "Gretzky's 2,857 points", "highlight": ["2,857"], "say": "Number two. Wayne Gretzky finished with two thousand eight hundred fifty seven points in the NHL."},
+  {"type": "stat", "value": 1963, "suffix": "", "label": "assists alone", "sub": "more than anyone's total points", "say": "His assists alone, one thousand nine hundred sixty three, beat every other player's total points."},
+  {"type": "list_item", "n": 1, "text": "100 points, one game", "highlight": ["100"], "say": "Number one. In nineteen sixty two, Wilt Chamberlain scored one hundred points in a single NBA game."},
+  {"type": "text", "text": "Bam Adebayo got to 83", "highlight": ["83"], "sub": "March 10, 2026 vs Wizards", "say": "Back in March, Bam Adebayo dropped eighty three. Second most ever, and still seventeen short."},
+  {"type": "outro", "text": "Which one falls first?", "cta": "Comment below", "highlight": ["first"], "say": "So which record falls first?"}
+ ]
+}
