@@ -1,0 +1,66 @@
+{
+ "format": "stat_shock",
+ "post_after": "2026-12-06T04:24",
+ "kicker": "GTA 6 · launch money",
+ "theme": "gaming",
+ "topic_key": "gta6",
+ "title": "GTA 6 made more in ONE day than GTA 5 did in three 💰 #gta6 #shorts",
+ "description": "Rockstar's own estimate for launch day alone: $3.79 billion. Did you buy it day one, or are you waiting? Figures reported by AP (via Fox10) and iTechPost; the week-one number is an Alinea Analytics estimate, not official.",
+ "hashtags": ["#gta6", "#gaming", "#rockstar", "#money", "#shorts"],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "$3.79 BILLION. One day.",
+   "highlight": ["$3.79", "BILLION."],
+   "say": "GTA 6 made almost four billion dollars in one day.",
+   "bg_hint": "drive"
+  },
+  {
+   "type": "stat",
+   "value": 3.79,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 2,
+   "label": "launch day sales",
+   "sub": "Rockstar's estimate",
+   "say": "Rockstar says launch day brought in three point seven nine billion dollars worldwide.",
+   "bg_hint": "beach drive"
+  },
+  {
+   "type": "stat",
+   "value": 32.5,
+   "suffix": "M",
+   "decimals": 1,
+   "label": "sold before launch",
+   "sub": "a cross-platform record",
+   "say": "And thirty two point five million copies were sold before the game even came out.",
+   "bg_hint": "street"
+  },
+  {
+   "type": "bars",
+   "title": "First-day sales",
+   "items": [
+    {"label": "GTA 5 (2013)", "value": 0.8, "display": "$800M"},
+    {"label": "GTA 6 (2026)", "value": 3.79, "display": "$3.79B"}
+   ],
+   "highlight": 1,
+   "say": "GTA 5 made eight hundred million on day one. It took three days to pass one billion.",
+   "bg_hint": "chase"
+  },
+  {
+   "type": "text",
+   "text": "53M+ copies in a week?",
+   "highlight": ["53M+"],
+   "sub": "Alinea Analytics estimate, unofficial",
+   "say": "One analytics firm estimates over fifty three million copies in the first week.",
+   "bg_hint": "helicopter"
+  },
+  {
+   "type": "outro",
+   "text": "Did you buy it day one?",
+   "cta": "Comment below",
+   "highlight": ["day one"],
+   "say": "So be honest. Did you buy it day one?"
+  }
+ ]
+}
