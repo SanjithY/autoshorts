@@ -1,0 +1,21 @@
+{
+ "format": "quiz",
+ "post_after": "2026-12-08T04:25",
+ "kicker": "Spotify Wrapped · quiz",
+ "title": "Only real music fans get 3/3 on this Wrapped quiz 🎧 #shorts",
+ "description": "Fun extra: BTS' \"SWIM\" was the only 2026 release in Spotify's global top 5 songs. Did your Wrapped match the world's? Numbers and rankings from Music Business Worldwide, ABC News and Euronews.",
+ "hashtags": ["#spotifywrapped", "#music", "#badbunny", "#quiz", "#shorts"],
+ "theme": "entertainment",
+ "topic_key": "music",
+ "stock_query": "headphones music concert lights",
+ "scenes": [
+  {"type": "hook", "text": "Wrapped 2026 quiz", "highlight": ["2026"], "say": "Spotify Wrapped is out. Guess the world's top three."},
+  {"type": "quiz_q", "question": "Most-streamed artist of 2026?", "options": ["Taylor Swift", "Bad Bunny", "Drake"], "answer": 1, "say": "Who was the most streamed artist this year?"},
+  {"type": "quiz_a", "question": "Most-streamed artist of 2026?", "options": ["Taylor Swift", "Bad Bunny", "Drake"], "answer": 1, "say": "Bad Bunny. Over nineteen point five billion streams, a record fifth crown."},
+  {"type": "quiz_q", "question": "Number one song in the world?", "options": ["Babydoll", "SWIM", "End of Beginning"], "answer": 2, "say": "Now the number one song worldwide."},
+  {"type": "quiz_a", "question": "Number one song in the world?", "options": ["Babydoll", "SWIM", "End of Beginning"], "answer": 2, "say": "End of Beginning by Djo. A song from twenty twenty two."},
+  {"type": "quiz_q", "question": "Which 2012 hit made the top 5?", "options": ["Call Me Maybe", "Beauty and a Beat", "Gangnam Style"], "answer": 1, "say": "A twenty twelve hit made the top five. Which one?"},
+  {"type": "quiz_a", "question": "Which 2012 hit made the top 5?", "options": ["Call Me Maybe", "Beauty and a Beat", "Gangnam Style"], "answer": 1, "say": "Beauty and a Beat by Justin Bieber and Nicki Minaj. Number four, fourteen years later."},
+  {"type": "outro", "text": "How many did you get?", "cta": "Comment it", "highlight": ["get"], "say": "How many did you get? Who topped yours?"}
+ ]
+}
