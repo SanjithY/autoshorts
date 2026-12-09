@@ -1,0 +1,19 @@
+{
+ "format": "top_list",
+ "post_after": "2026-12-09T04:24",
+ "kicker": "Gaming · origin stories",
+ "title": "Fortnite wasn't supposed to be Fortnite 🤯 #shorts",
+ "description": "Bonus one: Mario wasn't even a plumber at first. In 1981's Donkey Kong he was 'Jumpman', a carpenter. Which origin surprised you most? Info from PC Gamer, Wikipedia (Development of Overwatch), GameSpot and History.com.",
+ "hashtags": ["#fortnite", "#minecraft", "#overwatch", "#gamingfacts", "#shorts"],
+ "theme": "gaming",
+ "topic_key": "gaming",
+ "stock_query": "video game controller neon",
+ "scenes": [
+  {"type": "hook", "text": "They started as WHAT?", "highlight": ["WHAT"], "say": "These giant games started as something totally different."},
+  {"type": "list_item", "n": 3, "text": "Minecraft was 'Cave Game'", "highlight": ["Cave", "Game"], "say": "Number three. Minecraft's first name was Cave Game, back in twenty oh nine."},
+  {"type": "list_item", "n": 2, "text": "Overwatch rose from Titan", "highlight": ["Titan"], "say": "Number two. Overwatch was built from the ashes of Titan, a huge Blizzard game that got cancelled."},
+  {"type": "list_item", "n": 1, "text": "Fortnite was a zombie co-op", "highlight": ["zombie"], "say": "Number one. Fortnite was a co-op game about building forts and fighting zombie-like monsters."},
+  {"type": "text", "text": "Battle Royale took 2 months", "highlight": ["2 months"], "sub": "launched September 2017", "say": "Its Battle Royale mode was a side project Epic built in about two months. Then it took over the world."},
+  {"type": "outro", "text": "Biggest glow-up?", "cta": "Comment below", "highlight": ["glow-up"], "say": "Which game had the biggest glow up?"}
+ ]
+}
