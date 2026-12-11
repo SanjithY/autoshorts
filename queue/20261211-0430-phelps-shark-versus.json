@@ -1,0 +1,22 @@
+{
+ "format": "versus",
+ "post_after": "2026-12-11T04:25",
+ "kicker": "Sports · man vs shark",
+ "theme": "sports",
+ "stock_query": "great white shark underwater",
+ "title": "Michael Phelps raced a great white. It didn't go well 🦈 #shorts",
+ "description": "23 Olympic golds, and he still lost by two seconds. Fun extra: the water off South Africa was about 13°C, which is why he asked for a rematch somewhere warmer. Read more: Live Science, CBS News, Time (Shark Week 2017).",
+ "hashtags": ["#michaelphelps", "#sharkweek", "#swimming", "#sports", "#shorts"],
+ "scenes": [
+  {"type": "hook", "text": "Phelps vs a SHARK", "highlight": ["SHARK"], "say": "Michael Phelps once raced a great white shark. Sort of."},
+  {"type": "versus", "left": "Phelps", "right": "Great white", "rows": [
+    {"label": "100 m time", "l": "38.1 s", "r": "36.1 s"},
+    {"label": "Gear", "l": "Monofin", "r": "Just fins"},
+    {"label": "Olympic golds", "l": "23", "r": "0"}
+   ], "say": "Over one hundred meters, Phelps swam thirty eight point one seconds. The great white? Thirty six point one."},
+  {"type": "text", "text": "The shark was CGI", "highlight": ["CGI"], "sub": "built from real shark speed data", "say": "Plot twist: they never swam together. Discovery timed real sharks, then added a computer generated one."},
+  {"type": "text", "text": "He DID beat one shark", "highlight": ["beat"], "sub": "reef shark, 50 m, by 0.2 s", "say": "He did beat a reef shark over fifty meters, by two tenths of a second. A hammerhead still smoked him."},
+  {"type": "stat", "value": 11.7, "decimals": 1, "suffix": " s", "label": "faster than his record", "sub": "100 m fly WR: 49.82 s", "say": "And with that monofin, he went eleven point seven seconds faster than his own butterfly world record."},
+  {"type": "outro", "text": "Would he win a rematch?", "cta": "Vote below", "highlight": ["rematch"], "say": "Phelps asked for a rematch in warmer water. Would he win it?"}
+ ]
+}
