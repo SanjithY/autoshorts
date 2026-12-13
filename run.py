@@ -45,6 +45,7 @@ def load_ideas(st):
 
 
 PREFER = None   # a fixed-time queue file chosen by the scheduler for this run
+QUEUE_FILE = None   # name of the queue file this run is posting (kept in history to block reposts)
 
 
 def next_queued():
@@ -241,6 +242,8 @@ def main():
     queued = None if args.script or args.format else next_queued()
     if queued:
         qpath, meta = queued
+        global QUEUE_FILE
+        QUEUE_FILE = qpath.name
         fmt = meta.get("format", "queued")
         video = str(OUT / f"{stamp}-{fmt}.mp4")
         print(f"[run] using queued script {qpath.name}: {meta.get('title')}")
@@ -339,6 +342,15 @@ def main():
 def _publish(cfg, dry, st, stamp, fmt, video, meta):
     results = []
     if not dry:
+        # Never re-upload: check history and the channel's latest uploads first.
+        from pipeline.publish import dupes
+        why = dupes.already_posted(meta, cfg, st, QUEUE_FILE)
+        if why:
+            print(f"[run] NOT uploading '{meta.get('title')}': {why}")
+            st["posts"].append({"time": stamp, "format": fmt, "title": meta.get("title", ""),
+                                "queue_file": QUEUE_FILE, "results": [{"skipped": why}]})
+            save_state(st)
+            return
         from pipeline.publish import instagram, tiktok, youtube
         uploaders = {"youtube": youtube.upload, "tiktok": tiktok.upload, "instagram": instagram.upload}
         for name, on in cfg.get("platforms", {}).items():
@@ -353,7 +365,8 @@ def _publish(cfg, dry, st, stamp, fmt, video, meta):
                 results.append({"platform": name, "error": str(ex)[:300]})
     if dry:  # test renders never touch history (they used to mark clips as used)
         return
-    st["posts"].append({"time": stamp, "format": fmt, "title": meta.get("title", ""), "results": results})
+    st["posts"].append({"time": stamp, "format": fmt, "title": meta.get("title", ""),
+                        "queue_file": QUEUE_FILE, "results": results})
     save_state(st)
     if results and all("error" in r for r in results):
         sys.exit(1)  # makes the GitHub Actions run show red so you notice
