@@ -1,103 +1,114 @@
 {
- "ts": 1797027059.28501,
- "updated": "2026-12-11 22:10 UTC",
+ "ts": 1797126875.1086993,
+ "updated": "2026-12-13 01:54 UTC",
  "google_trends": [
   {
-   "query": "charlie weis jr",
+   "query": "st. louis vs vancouver",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "'Bought-in' St. Louis City takes identity road as USOC, MLS Cup double hunt continues",
+     "url": "https://www.usatoday.com/story/sports/soccer/mls/2026/12/12/st-louis-city-mls-playoffs-vancouver-whitecaps/93206875007/",
+     "source": "USA Today"
+    }
+   ]
+  },
+  {
+   "query": "knicks schedule",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Charlotte Hornets fans are once again sick and tired of being sick and tired",
+     "url": "https://www.charlotteobserver.com/sports/charlotte-hornets/article318315546.html",
+     "source": "Charlotte Observer"
+    }
+   ]
+  },
+  {
+   "query": "smu volleyball",
    "traffic": "200+",
    "news": [
     {
-     "title": "Scott Rabalais: Lane Kiffin\u2019s staffing decisions to weigh heavily on his, LSU program\u2019s future",
-     "url": "https://www.nola.com/sports/lsu/football/lsu-lane-kiffin-blake-baker-tigers-liberty-bowl-joe-houston-dane-stevens/article_516e8b63-8d23-4f6c-994e-f9addcb5a66e.html",
-     "source": "NOLA.com"
+     "title": "Louisville, SMU meet for third time with Final Four berth on the line",
+     "url": "https://247sports.com/college/louisville/article/louisville-smu-meet-for-third-time-with-final-four-berth-on-the-line-294267785/",
+     "source": "247Sports"
     }
    ]
   },
   {
-   "query": "karely ruiz",
-   "traffic": "500+",
+   "query": "arabella stanton",
+   "traffic": "200+",
    "news": [
     {
-     "title": "\u00bfQui\u00e9n es Edwin Mendoza, el influencer regio que busca ganar La Mansi\u00f3n VIP 2?",
-     "url": "https://www.posta.com.mx/nuevo-leon/quien-es-edwin-mendoza-el-influencer-regio-que-busca-ganar-la-mansion-vip-2/vl2289041",
-     "source": "PostaMx"
+     "title": "Daniel Radcliffe & Rupert Grint Wrote Letters To New Harry Potter Stars. Emma Watson Hasn\u2019t \u2018Reached Out\u2019",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/daniel-radcliffe-rupert-grint-wrote-183850235.html",
+     "source": "Yahoo"
     }
    ]
   },
   {
-   "query": "variety",
-   "traffic": "1000+",
+   "query": "seth rogen",
+   "traffic": "200+",
    "news": [
     {
-     "title": "The 10 Biggest Box Office Bombs of 2026",
-     "url": "https://screencrush.com/biggest-box-office-bombs-2026/",
-     "source": "ScreenCrush"
+     "title": "Seth Rogen Rewatches Superbad, Knocked Up, Freaks and Geeks & More",
+     "url": "https://www.yahoo.com/entertainment/videos/seth-rogen-rewatches-superbad-knocked-170000072.html",
+     "source": "Yahoo"
     }
    ]
   },
   {
-   "query": "best chance white christmas regions",
-   "traffic": "10000+",
+   "query": "braylon mullins",
+   "traffic": "200+",
    "news": [
     {
-     "title": "What does a strong El Ni\u00f1o season mean for winter in Maryland? Here's the updated 2026-2027 outlook.",
-     "url": "https://www.cbsnews.com/baltimore/news/el-nino-2026-maryland-winter-weather/",
-     "source": "CBS News"
+     "title": "College basketball picks, schedule: Predictions for Kansas vs. UConn, more top games Saturday",
+     "url": "https://www.cbssports.com/college-basketball/news/college-basketball-picks-schedule-predictions-kansas-uconn-kentucky-louisville-top-25-games/",
+     "source": "CBS Sports"
     }
    ]
   },
   {
-   "query": "mackenzie scott 39 million gift",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Philanthropist MacKenzie Scott gives $39 million to Addison-based Native American nonprofit",
-     "url": "https://www.dallasnews.com/business/philanthropy/article/mackenzie-scott-39million-texas-nonprofit-22569238.php",
-     "source": "Dallas News"
-    }
-   ]
-  },
-  {
-   "query": "elijah blue allman conservatorship update",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Cher Drops California Conservatorship Bid for Elijah Blue Allman",
-     "url": "https://www.rollingstone.com/music/music-news/cher-drops-conservatorship-bid-for-elijah-blue-allman-1235674495/",
-     "source": "Rolling Stone"
-    }
-   ]
-  },
-  {
-   "query": "jason statham",
+   "query": "nuggets vs jazz",
    "traffic": "2000+",
    "news": [
     {
-     "title": "Goodbye John Wick, Jason Statham's 2026 Assassin Action Thriller Is Officially #1 on Streaming",
-     "url": "https://movieweb.com/jason-statham-shelter-stream-prime-december-2026/",
-     "source": "MovieWeb"
+     "title": "Nuggets vs. Jazz Prediction, Odds and Best NBA Prop Bets for Saturday, Dec. 12",
+     "url": "https://www.si.com/betting/nuggets-vs-jazz-prediction-odds-and-best-nba-prop-bets-for-saturday-dec-12-2026",
+     "source": "Sports Illustrated"
     }
    ]
   },
   {
-   "query": "spurs vs celtics",
+   "query": "jumanji open world",
    "traffic": "2000+",
    "news": [
     {
-     "title": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary",
-     "url": "https://www.nba.com/game/sas-vs-bos-0062600001",
-     "source": "NBA.com"
+     "title": "Jack Black and Dwayne Johnson hug emotional mother and son at Jumanji screening: \u2018He loves you\u2019",
+     "url": "https://ew.com/jack-black-dwayne-johnson-greet-emotional-family-at-jumanji-screening-12367591",
+     "source": "Entertainment Weekly"
     }
    ]
   },
   {
-   "query": "john currie",
-   "traffic": "5000+",
+   "query": "tiger",
+   "traffic": "500+",
    "news": [
     {
-     "title": "Jeffries blasts Wake Forest coach for departure, criticizes college sports bill",
-     "url": "https://thehill.com/policy/sports-gaming/6275161-jeffries-blasts-dickert-michigan/",
-     "source": "The Hill"
+     "title": "Escaped killer tiger becomes India\u2019s latest internet sensation",
+     "url": "https://www.cnn.com/2026/12/11/asia/india-tiger-zoo-search-internet-meme-intl-hnk",
+     "source": "CNN"
+    }
+   ]
+  },
+  {
+   "query": "nate sheppard",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Where Duke, UNC, NC State, Wake players landed on All-ACC football teams",
+     "url": "https://www.newsobserver.com/sports/college/acc/article318398085.html",
+     "source": "Raleigh News & Observer"
     }
    ]
   }
