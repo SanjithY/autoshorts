@@ -1,0 +1,19 @@
+{
+ "format": "myth_or_fact",
+ "post_after": "2026-12-12T04:25",
+ "kicker": "Gaming · true or false",
+ "theme": "gaming",
+ "topic_key": "gaming",
+ "stock_query": "retro video game console",
+ "title": "Did blowing on your Nintendo games actually work? 🎮 #shorts",
+ "description": "Plot twist: Nintendo itself warned players not to do it. Extra fact for the comments: before video games, Nintendo sold hand-made hanafuda playing cards, starting in 1889. Info from Kotaku, iFixit, NPR and Nintendo's own company history.",
+ "hashtags": ["#nintendo", "#retrogaming", "#mario", "#trueorfalse", "#shorts"],
+ "scenes": [
+  {"type": "hook", "text": "Your childhood LIED", "highlight": ["LIED"], "say": "Two Nintendo facts everyone repeats. Only one is real."},
+  {"type": "quiz_q", "question": "Blowing in cartridges fixed them", "options": ["TRUE", "FALSE"], "answer": 1, "say": "Blowing into a Nintendo cartridge fixed the glitchy screen. True or false?"},
+  {"type": "quiz_a", "question": "Blowing in cartridges fixed them", "options": ["TRUE", "FALSE"], "answer": 1, "say": "False. Pulling it out and pushing it back in did the work. Nintendo even warned that your breath could corrode the contacts."},
+  {"type": "quiz_q", "question": "Mario is named after a landlord", "options": ["TRUE", "FALSE"], "answer": 0, "say": "Mario got his name from a real landlord. True or false?"},
+  {"type": "quiz_a", "question": "Mario is named after a landlord", "options": ["TRUE", "FALSE"], "answer": 0, "say": "True! Nintendo of America rented a warehouse from a man named Mario Segale. Staff named their jumping hero after him."},
+  {"type": "outro", "text": "Still blowing on them?", "cta": "Be honest", "highlight": ["blowing"], "say": "Be honest. Did you blow on your games too?"}
+ ]
+}
