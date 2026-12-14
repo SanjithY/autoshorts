@@ -1,114 +1,92 @@
 {
- "ts": 1797217136.685259,
- "updated": "2026-12-14 02:58 UTC",
+ "ts": 1797288141.6073458,
+ "updated": "2026-12-14 22:42 UTC",
  "google_trends": [
   {
-   "query": "jj watt",
-   "traffic": "1000+",
+   "query": "el nino winter snow states",
+   "traffic": "10000+",
    "news": [
     {
-     "title": "J.J. Watt, Terry McAulay beef over roughing the passer rules",
-     "url": "https://awfulannouncing.com/nfl/jj-watt-terry-mcaulay-beef-roughing-the-passer-rules.html",
-     "source": "Awful Announcing"
+     "title": "A Storm Shaped by El Ni\u00f1o Will Make a Mess of the East Coast Next Week",
+     "url": "https://www.nytimes.com/2026/12/11/weather/east-coast-storm-rain-snow-forecast.html",
+     "source": "The New York Times"
     }
    ]
   },
   {
-   "query": "spurs game tonight",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Spurs\u2019 Tobias Harris Expected To Make Season Debut Sunday",
-     "url": "https://www.hoopsrumors.com/2026/12/spurs-tobias-harris-expected-to-make-season-debut-sunday.html",
-     "source": "Hoops Rumors"
-    }
-   ]
-  },
-  {
-   "query": "carter bryant",
+   "query": "blake baker",
    "traffic": "500+",
    "news": [
     {
-     "title": "Spurs\u2019 Carter Bryant reveals why Victor Wembanyama is \u2018the best player in the world\u2019",
-     "url": "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-carter-bryant-reveals-why-victor-wembanyama-the-best-player-the-world",
-     "source": "ClutchPoints"
+     "title": "Lane Kiffin makes change on LSU football staff, fires Joe Houston | Reports",
+     "url": "https://www.star-telegram.com/sports/article318553748.html",
+     "source": "Fort Worth Star-Telegram"
     }
    ]
   },
   {
-   "query": "nicolas iba\u00f1ez",
+   "query": "sauce gardner",
    "traffic": "200+",
    "news": [
     {
-     "title": "Nicol\u00e1s Ib\u00e1\u00f1ez escala entre los goleadores hist\u00f3ricos de la Liguilla y ampl\u00eda su ventaja sobre Henry Mart\u00edn",
-     "url": "https://www.clarosports.com/futbol/liga-mx/nicolas-ibanez-escala-entre-los-goleadores-historicos-de-la-liguilla-y-amplia-su-ventaja-sobre-henry-martin/",
-     "source": "Claro Sports"
+     "title": "Sauce Gardner Set to miss rest of season",
+     "url": "https://www.thefantasyfootballers.com/news/653263/-set-to-miss-rest-of-season/",
+     "source": "Fantasy Footballers Podcast"
     }
    ]
   },
   {
-   "query": "roberto alvarado",
+   "query": "austin butler",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Miami Vice comes home \u2014 with $1 million in Miami-Dade taxpayer money",
+     "url": "https://politicalcortadito.com/2026/12/07/miami-vice-85-filming-noise-taxpayer-money/",
+     "source": "Political Cortadito"
+    }
+   ]
+  },
+  {
+   "query": "i play rocky pulled theaters",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Rocky on Rocky: Sylvester Stallone Meets Anthony Ippolito to Unpack Why the Movie Could Never Be Made Today and Acting With 140-Pound Dogs",
+     "url": "https://variety.com/2026/film/features/sylvester-stallone-rocky-anthony-ippolito-interview-1236962040/",
+     "source": "Variety"
+    }
+   ]
+  },
+  {
+   "query": "jaguars schedule",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "\u2018Worst Take of the Season,\u2019 \u2018Just Stop It\u2019 \u2014 NFL Fans Call Out 2-Time Super Bowl Champ for Urging Jaguars to \u2018Move On\u2019 From Trevor Lawrence",
+     "url": "https://sports.yahoo.com/nfl/articles/worst-season-just-stop-nfl-025057770.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "query": "net stock",
    "traffic": "200+",
    "news": [
     {
-     "title": "EN VIVO: Chivas vs Cruz Azul, Final Vuelta Apertura 2026",
-     "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17630838/chivas-vs-cruz-azul-en-vivo-final-vuelta-apertura-2026",
-     "source": "ESPN Deportes"
+     "title": "Cloudflare climbs after landing $8.6B CPU computing deal; raises guidance",
+     "url": "https://seekingalpha.com/news/4682362-cloudflare-climbs-after-landing-86b-cpu-computing-deal-raises-guidance",
+     "source": "Seeking Alpha"
     }
    ]
   },
   {
-   "query": "spurs score",
+   "query": "best movies 2026",
    "traffic": "500+",
    "news": [
     {
-     "title": "Celtics take Spurs to school, hang on to win NBA Cup championship",
-     "url": "https://www.bostonglobe.com/2026/12/11/sports/nba-cup-celtics-spurs-game-score/",
-     "source": "The Boston Globe"
-    }
-   ]
-  },
-  {
-   "query": "diego campillo",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Banderazo en la Noria rumbo al bicampeonato de Cruz Azul",
-     "url": "https://www.telemundo.com/deportes/futbol-estelar-liga-mx/banderazo-en-la-noria-rumbo-al-bicampeonato-de-cruz-azul-rcna614181",
-     "source": "Telemundo"
-    }
-   ]
-  },
-  {
-   "query": "hilary duff",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "EXCLUSIVE: Hilary Duff\u2019s Makeup Artist Reveals Every Step Behind Her Z100 Jingle Ball Look",
-     "url": "https://www.latimes.com/live-well/beauty/story/2026-12-11/hilary-duff-z100-jingle-ball-makeup-skin",
-     "source": "Los Angeles Times"
-    }
-   ]
-  },
-  {
-   "query": "luis romo",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "La lesi\u00f3n de Luis Romo: Qu\u00e9 le pas\u00f3 al capit\u00e1n de Chivas en la final vs. Cruz Azul del Apertura 2026",
-     "url": "https://www.sportingnews.com/us-es/futbol/news/lesion-luis-romo-chivas-final-apertura-vs-cruz-azul/1f2c457270096d6a0234bb24",
-     "source": "Sporting News"
-    }
-   ]
-  },
-  {
-   "query": "avery johnson",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "K-State Q&A: On Avery Johnson, Gene Taylor, football transfers and roster money",
-     "url": "https://www.kansas.com/sports/college/big-12/kansas-state/article318495076.html",
-     "source": "Wichita Eagle"
+     "title": "In a disappointing year for Hollywood, international films are the best of 2026",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6070531/justin-chang-best-movies-2026",
+     "source": "NPR"
     }
    ]
   }
