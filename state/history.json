@@ -498,6 +498,20 @@
      "privacy": "public"
     }
    ]
+  },
+  {
+   "time": "20261214-0258",
+   "format": "versus",
+   "title": "Michael Phelps raced a great white. It didn't go well \ud83e\udd88 #shorts",
+   "queue_file": "20261211-0430-phelps-shark-versus.json",
+   "results": [
+    {
+     "platform": "youtube",
+     "id": "ztu1xIiZKfg",
+     "url": "https://youtube.com/shorts/ztu1xIiZKfg",
+     "privacy": "public"
+    }
+   ]
   }
  ],
  "used_urls": [
@@ -540,5 +554,6 @@
   "03_quiz",
   "b05_myth_platforms",
   "b04_versus_iv"
- ]
+ ],
+ "yt_channel_id": "UCjl-OvfjO2btd3SXBFbQHpA"
 }
