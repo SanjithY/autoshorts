@@ -1,0 +1,60 @@
+{
+ "format": "stat_shock",
+ "post_after": "2026-12-14T04:25",
+ "kicker": "Pokémon · record sale",
+ "theme": "money",
+ "topic_key": "pokemon",
+ "stock_query": "trading cards collection",
+ "title": "One Pikachu card. $16.5 MILLION ⚡ #shorts",
+ "description": "Would you have sold it or kept it? Fun extra: the card was drawn by Atsuko Nishida, the artist who designed Pikachu. Read more: Guinness World Records, ABC7, Sports Illustrated (Goldin auction, February 2026).",
+ "hashtags": ["#pokemon", "#pikachu", "#pokemoncards", "#worldrecord", "#shorts"],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "ONE card. $16.5 MILLION",
+   "highlight": ["$16.5", "MILLION"],
+   "say": "This one Pikachu card sold for sixteen and a half million dollars."
+  },
+  {
+   "type": "stat",
+   "value": 16.49,
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 2,
+   "label": "final sale price",
+   "sub": "Guinness record for a Pokémon card",
+   "say": "In February, Logan Paul's Pikachu Illustrator sold at auction for sixteen point four nine million dollars, fees included."
+  },
+  {
+   "type": "text",
+   "text": "Never sold in stores",
+   "highlight": ["Never"],
+   "sub": "a 1998 art contest prize",
+   "say": "You could never buy it in a store. It was a prize for winners of a 1998 illustration contest in Japan."
+  },
+  {
+   "type": "bars",
+   "title": "Same card, two sales",
+   "items": [
+    {"label": "2021", "value": 5.275, "display": "$5.28M"},
+    {"label": "2026", "value": 16.49, "display": "$16.49M"}
+   ],
+   "highlight": 1,
+   "say": "Logan Paul paid five point two seven five million for it in 2021. Five years later, it sold for more than triple."
+  },
+  {
+   "type": "text",
+   "text": "The only perfect 10",
+   "highlight": ["perfect 10"],
+   "sub": "graded PSA 10",
+   "say": "Why so much? It's believed to be the only copy graded a perfect ten."
+  },
+  {
+   "type": "outro",
+   "text": "Sell it or keep it?",
+   "cta": "Comment below",
+   "highlight": ["Sell", "keep"],
+   "say": "So be honest. Would you have sold it, or kept it forever?"
+  }
+ ]
+}
