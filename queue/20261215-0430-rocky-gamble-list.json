@@ -1,0 +1,19 @@
+{
+ "format": "top_list",
+ "post_after": "2026-12-15T04:25",
+ "kicker": "Movies · true story",
+ "title": "He had about $100. He still said no to $360,000 🥊 #shorts",
+ "description": "Bet on yourself, or take the cash? The story of how Rocky got made is now a movie of its own: I Play Rocky, directed by Peter Farrelly with Anthony Ippolito as a young Stallone. Facts checked with Smithsonian Magazine, Fox News, TV Insider and Mental Floss (some tellings put the offer at $340,000).",
+ "hashtags": ["#rocky", "#stallone", "#movies", "#underdog", "#shorts"],
+ "theme": "entertainment",
+ "topic_key": "movies",
+ "stock_query": "boxing gym punching bag",
+ "scenes": [
+  {"type": "hook", "text": "Almost broke. Then he said NO.", "highlight": ["NO"], "say": "Almost broke, he turned down a fortune. Here's why."},
+  {"type": "list_item", "n": 3, "text": "Rocky written in ~3 days", "highlight": ["3", "days"], "say": "Number three. Sylvester Stallone wrote the first draft of Rocky in about three days."},
+  {"type": "list_item", "n": 2, "text": "He refused $360,000", "highlight": ["$360,000"], "say": "Number two. Producers offered up to three hundred sixty thousand dollars for the script. He had about a hundred in the bank, and said no unless he played Rocky."},
+  {"type": "list_item", "n": 1, "text": "$1M film, Best Picture", "highlight": ["Best", "Picture"], "say": "Number one. They made it for about one million dollars. It earned over two hundred twenty five million and won Best Picture."},
+  {"type": "text", "text": "Now his gamble is a movie", "highlight": ["movie"], "sub": "I Play Rocky, in theaters", "say": "That gamble is now a movie of its own, called I Play Rocky."},
+  {"type": "outro", "text": "Money or the role?", "cta": "Comment below", "highlight": ["role"], "say": "Would you have taken the money, or bet on yourself?"}
+ ]
+}
