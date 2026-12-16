@@ -1,0 +1,70 @@
+{
+ "format": "stickman",
+ "post_after": "2026-12-16T04:25",
+ "kicker": "True story",
+ "theme": "story",
+ "topic_key": "stories",
+ "title": "Atari buried a game in the desert. People called it a myth 🕹️ #shorts",
+ "description": "Gaming's weirdest urban legend turned out to be real. Around 728,000 cartridges went into the Alamogordo landfill in September 1983, according to the Atari manager who ran the burial, and the 2014 dig was filmed for the documentary Atari: Game Over. Read more: Wikipedia (Atari video game burial), Engadget, Waste360, Archaeology Magazine.",
+ "hashtags": ["#atari", "#retrogaming", "#gaminghistory", "#truestory", "#shorts"],
+ "stock_query": "desert landfill trucks",
+ "scenes": [
+  {"type": "stick", "setting": "gaming", "title": "ATARI BURIED A GAME", "speaker": "a", "camera": "zoom_in",
+   "say": "In 1983, Atari buried a video game in the desert. Everyone called it a myth. It wasn't.",
+   "actors": [
+    {"id": "a", "x": 0.5, "color": "#ff2e63", "outfit": "hoodie", "hair": "spiky", "hair_color": "#3c2818", "prop": "controller",
+     "do": [{"at": 0, "action": "idle", "face": "neutral"}, {"at": 1.6, "action": "shocked", "face": "shock", "icon": "!"}, {"at": 3.4, "action": "point", "face": "smug"}]}
+   ],
+   "fx": ["exclaim"]},
+  {"type": "stick", "setting": "room", "speaker": "b",
+   "say": "Atari gave one programmer about five weeks to turn E.T., the year's biggest movie, into a game.",
+   "actors": [
+    {"id": "b", "x": 0.4, "color": "#2e5bff", "outfit": "shirt", "hat": "glasses", "hair": "curly", "hair_color": "#2a1a10",
+     "do": [{"at": 0, "action": "sit", "face": "neutral"}, {"at": 1.8, "action": "think", "face": "shock", "icon": "sweat"}, {"at": 3.6, "action": "facepalm", "face": "sad"}]}
+   ],
+   "props": [{"kind": "sign", "x": 0.78, "text": "5 WEEKS", "color": "#ffb703"}],
+   "bubble": {"actor": "b", "text": "FIVE WEEKS?!"},
+   "fx": ["sweat"]},
+  {"type": "stick", "setting": "gaming", "speaker": "a",
+   "say": "Players were confused, and millions of cartridges reportedly went unsold.",
+   "actors": [
+    {"id": "a", "x": 0.35, "color": "#ff2e63", "outfit": "hoodie", "hair": "spiky", "hair_color": "#3c2818", "prop": "controller",
+     "do": [{"at": 0, "action": "phone", "face": "neutral"}, {"at": 1.3, "action": "look", "face": "neutral", "icon": "?"}, {"at": 2.6, "action": "angry", "face": "angry", "icon": "anger"}]}
+   ],
+   "props": [{"kind": "chart", "x": 0.75, "values": [8, 4, 1], "labels": ["MADE", "SOLD", "FUN"]}],
+   "bubble": {"actor": "a", "text": "WHAT IS THIS?"}},
+  {"type": "stick", "setting": "field", "speaker": "c", "camera": "pan",
+   "say": "So trucks hauled them to a landfill in Alamogordo, New Mexico, and poured concrete over the pile.",
+   "actors": [
+    {"id": "c", "x": 0.75, "color": "#06d6a0", "outfit": "uniform", "hat": "cap", "hair": "short",
+     "do": [{"at": 0, "action": "wave", "face": "neutral"}, {"at": 1.6, "action": "point", "face": "smug"}, {"at": 3.2, "action": "shrug"}]}
+   ],
+   "props": [{"kind": "car", "x": -0.3, "move_to": 0.35, "move_time": 2, "color": "#8d99ae"},
+             {"kind": "sign", "x": 0.15, "text": "LANDFILL", "color": "#e63946", "at": 1.0}],
+   "fx": ["impact"]},
+  {"type": "stick", "setting": "field", "speaker": "d", "title": "2014: THE DIG",
+   "say": "Then in 2014, a film crew dug it up and pulled out about thirteen hundred cartridges. E.T. included.",
+   "actors": [
+    {"id": "d", "x": 0.35, "color": "#ffb703", "outfit": "vest", "hat": "cap", "hair": "long", "hair_color": "#5a3a1a",
+     "do": [{"at": 0, "action": "kneel", "face": "neutral"}, {"at": 1.5, "action": "throw", "face": "neutral"}, {"at": 3.0, "action": "celebrate", "face": "happy", "icon": "!"}]},
+    {"id": "a", "x": 0.75, "color": "#ff2e63", "outfit": "hoodie", "hair": "spiky", "hair_color": "#3c2818",
+     "do": [{"at": 0, "action": "look", "face": "neutral"}, {"at": 2.8, "action": "shocked", "face": "shock"}]}
+   ],
+   "bubble": {"actor": "d", "text": "IT'S REAL!"},
+   "fx": ["confetti"], "camera": "punch"},
+  {"type": "stick", "setting": "city_day", "speaker": "e",
+   "say": "One of those dug-up E.T. cartridges later sold for over fifteen hundred dollars.",
+   "actors": [
+    {"id": "e", "x": 0.5, "color": "#9b5de5", "outfit": "suit", "hat": "tophat", "hair": "short",
+     "do": [{"at": 0, "action": "walk", "to": 0.5}, {"at": 1.4, "action": "count_money", "face": "happy", "icon": "money"}, {"at": 3.0, "action": "laugh", "face": "smug"}]}
+   ],
+   "props": [{"kind": "money_rain", "at": 1.4}],
+   "bubble": {"actor": "e", "text": "$1,500+"}},
+  {"type": "stick", "setting": "gaming", "speaker": "a", "title": "WOULD YOU BUY IT?",
+   "say": "Would you pay that for a game that spent over thirty years in a dump?",
+   "actors": [
+    {"id": "a", "x": 0.5, "color": "#ff2e63", "outfit": "hoodie", "hair": "spiky", "hair_color": "#3c2818", "prop": "controller",
+     "do": [{"at": 0, "action": "shrug", "face": "neutral", "icon": "?"}, {"at": 1.6, "action": "point", "face": "happy"}]}
+   ]}
+ ]
+}
