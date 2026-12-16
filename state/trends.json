@@ -1,92 +1,114 @@
 {
- "ts": 1797288141.6073458,
- "updated": "2026-12-14 22:42 UTC",
+ "ts": 1797386830.450833,
+ "updated": "2026-12-16 02:07 UTC",
  "google_trends": [
   {
-   "query": "el nino winter snow states",
-   "traffic": "10000+",
+   "query": "marlo thomas",
+   "traffic": "1000+",
    "news": [
     {
-     "title": "A Storm Shaped by El Ni\u00f1o Will Make a Mess of the East Coast Next Week",
-     "url": "https://www.nytimes.com/2026/12/11/weather/east-coast-storm-rain-snow-forecast.html",
-     "source": "The New York Times"
+     "title": "Marlo Thomas Explains How St. Jude Got Its Name, Drew Barrymore",
+     "url": "https://www.broadwayworld.com/bwwtv/article/Marlo-Thomas-Explains-How-St-Jude-Got-Its-Name-Drew-Barrymore-20261215",
+     "source": "BroadwayWorld"
     }
    ]
   },
   {
-   "query": "blake baker",
-   "traffic": "500+",
+   "query": "capitals vs stars",
+   "traffic": "1000+",
    "news": [
     {
-     "title": "Lane Kiffin makes change on LSU football staff, fires Joe Houston | Reports",
-     "url": "https://www.star-telegram.com/sports/article318553748.html",
-     "source": "Fort Worth Star-Telegram"
-    }
-   ]
-  },
-  {
-   "query": "sauce gardner",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Sauce Gardner Set to miss rest of season",
-     "url": "https://www.thefantasyfootballers.com/news/653263/-set-to-miss-rest-of-season/",
-     "source": "Fantasy Footballers Podcast"
-    }
-   ]
-  },
-  {
-   "query": "austin butler",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Miami Vice comes home \u2014 with $1 million in Miami-Dade taxpayer money",
-     "url": "https://politicalcortadito.com/2026/12/07/miami-vice-85-filming-noise-taxpayer-money/",
-     "source": "Political Cortadito"
-    }
-   ]
-  },
-  {
-   "query": "i play rocky pulled theaters",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Rocky on Rocky: Sylvester Stallone Meets Anthony Ippolito to Unpack Why the Movie Could Never Be Made Today and Acting With 140-Pound Dogs",
-     "url": "https://variety.com/2026/film/features/sylvester-stallone-rocky-anthony-ippolito-interview-1236962040/",
-     "source": "Variety"
-    }
-   ]
-  },
-  {
-   "query": "jaguars schedule",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "\u2018Worst Take of the Season,\u2019 \u2018Just Stop It\u2019 \u2014 NFL Fans Call Out 2-Time Super Bowl Champ for Urging Jaguars to \u2018Move On\u2019 From Trevor Lawrence",
-     "url": "https://sports.yahoo.com/nfl/articles/worst-season-just-stop-nfl-025057770.html",
+     "title": "Line Combinations: Stars vs Capitals",
+     "url": "https://sports.yahoo.com/nhl/articles/line-combinations-stars-vs-capitals-190742825.html",
      "source": "Yahoo Sports"
     }
    ]
   },
   {
-   "query": "net stock",
+   "query": "bill murray",
    "traffic": "200+",
    "news": [
     {
-     "title": "Cloudflare climbs after landing $8.6B CPU computing deal; raises guidance",
-     "url": "https://seekingalpha.com/news/4682362-cloudflare-climbs-after-landing-86b-cpu-computing-deal-raises-guidance",
-     "source": "Seeking Alpha"
+     "title": "National Lampoon Live Show Set With Chevy Chase, Bill Murray",
+     "url": "https://variety.com/2026/film/news/national-lampoon-live-show-chevy-chase-bill-murray-1236964650/",
+     "source": "Variety"
     }
    ]
   },
   {
-   "query": "best movies 2026",
+   "query": "harrison barnes",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Sophie Cunningham takes a step toward reaching out to the Indiana Fever's new general manager, Becky Bonner, amid her uncertain future",
+     "url": "https://www.marca.com/en/basketball/wnba/indiana-fever/2026/12/13/sophie-cunningham-takes-step-toward-reaching-out-to-the-indiana-fever-s-new-general-manager-becky-bonner-amid-her-uncertain-future.html",
+     "source": "MARCA"
+    }
+   ]
+  },
+  {
+   "query": "dune 3",
+   "traffic": "10000+",
+   "news": [
+    {
+     "title": "\u2018Avengers: Doomsday\u2019 Could Shatter Box Office Record With $400 Million-Plus Debut, \u2018Dune 3\u2019 Eyes Huge $90 Million Launch",
+     "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-break-record-1236973802/",
+     "source": "Variety"
+    }
+   ]
+  },
+  {
+   "query": "only murders in london",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Only Murders in London review \u2013 back to its best. What a relief! | Television & radio",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus",
+     "source": "The Guardian"
+    }
+   ]
+  },
+  {
+   "query": "clima para amanh\u00e3",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Defesa Civil alerta para chuvas intensas em quatro munic\u00edpios do Amazonas",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/14/defesa-civil-alerta-para-chuvas-intensas-em-quatro-municipios-do-amazonas/",
+     "source": "Portal do Marcos Santos"
+    }
+   ]
+  },
+  {
+   "query": "is dylan harper playing tonight",
    "traffic": "500+",
    "news": [
     {
-     "title": "In a disappointing year for Hollywood, international films are the best of 2026",
-     "url": "https://www.npr.org/2026/12/11/nx-s1-6070531/justin-chang-best-movies-2026",
-     "source": "NPR"
+     "title": "Spurs reveal huge Victor Wembanyama, Dylan Harper final status vs. LA Clippers",
+     "url": "https://basketnews.com/news-261188-spurs-reveal-huge-victor-wembanyama-dylan-harper-final-status-vs-la-clippers.html",
+     "source": "BasketNews.com"
+    }
+   ]
+  },
+  {
+   "query": "maggie hassan",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Hassan targets AI threats, ICE reforms as chair",
+     "url": "https://www.unionleader.com/news/politics/hassan-targets-ai-threats-ice-reforms-as-chair-c3bad507",
+     "source": "New Hampshire Union Leader"
+    }
+   ]
+  },
+  {
+   "query": "jonathan majors",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Kang's MCU Return Still a Possibility According to MCU Boss, \"One of the Greatest Marvel Villains\"",
+     "url": "https://comicbook.com/movies/news/kangs-mcu-return-still-a-possibility-according-to-mcu-boss-one-of-the-greatest-marvel-villains/",
+     "source": "ComicBook.com"
     }
    ]
   }
