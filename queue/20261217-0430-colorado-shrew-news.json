@@ -1,0 +1,79 @@
+{
+ "format": "news_flash",
+ "post_after": "2026-12-17T04:24",
+ "kicker": "Science news",
+ "theme": "news",
+ "topic_key": "news",
+ "stock_query": "colorado mountains forest",
+ "title": "America just found a new mammal. It weighs less than a nickel #shorts",
+ "description": "Nobody had added a new land mammal to the US list since a Texas pocket mouse in 1938. Then a shrew skull from Colorado's San Juan Mountains looked a little off. Info from CU Boulder (Journal of Mammalogy), New Atlas and Colorado Public Radio.",
+ "hashtags": [
+  "#science",
+  "#animals",
+  "#newspecies",
+  "#colorado",
+  "#shorts"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "A brand NEW mammal",
+   "highlight": [
+    "NEW"
+   ],
+   "say": "Scientists just found a brand new mammal. In America."
+  },
+  {
+   "type": "stat",
+   "value": 1938,
+   "decimals": 0,
+   "label": "last new US mammal",
+   "sub": "a pocket mouse in Texas",
+   "say": "The last new land mammal found in the US was a Texas pocket mouse, back in nineteen thirty eight."
+  },
+  {
+   "type": "text",
+   "text": "Meet the Miipʉvʉchi shrew",
+   "highlight": [
+    "shrew"
+   ],
+   "sub": "Ute for \"tiny\"",
+   "say": "It's a shrew called the Mee poo vooch. That's the Ute word for tiny."
+  },
+  {
+   "type": "text",
+   "text": "Lighter than a nickel",
+   "highlight": [
+    "nickel"
+   ],
+   "sub": "about 3 inches long",
+   "say": "It's about three inches long and weighs less than a nickel."
+  },
+  {
+   "type": "text",
+   "text": "Hidden in plain sight",
+   "highlight": [
+    "plain sight"
+   ],
+   "sub": "first noticed in 2012",
+   "say": "A researcher spotted its odd skull in twenty twelve. CT scans and DNA proved it was new."
+  },
+  {
+   "type": "stat",
+   "value": 9,
+   "decimals": 0,
+   "label": "ever found",
+   "sub": "only in Colorado's San Juan Mountains",
+   "say": "Only nine have ever been found, all in Colorado's San Juan Mountains."
+  },
+  {
+   "type": "outro",
+   "text": "What's still out there?",
+   "cta": "Comment below",
+   "highlight": [
+    "out there"
+   ],
+   "say": "If a new mammal hid this long, what else are we missing?"
+  }
+ ]
+}
