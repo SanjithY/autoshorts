@@ -1,114 +1,103 @@
 {
- "ts": 1797476393.0372763,
- "updated": "2026-12-17 02:59 UTC",
+ "ts": 1797548402.1559231,
+ "updated": "2026-12-17 23:00 UTC",
  "google_trends": [
   {
-   "query": "kyrie irving",
+   "query": "martin expands seven kingdoms franchise",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+     "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+     "source": "Ars Technica"
+    }
+   ]
+  },
+  {
+   "query": "secret wars release date",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Marvel Boss Reveals \u2018Avengers: Secret Wars\u2019 Has Already Started Filming",
+     "url": "https://collider.com/marvel-avengers-secret-wars-production-update/",
+     "source": "Collider"
+    }
+   ]
+  },
+  {
+   "query": "nasdaq composite",
    "traffic": "1000+",
    "news": [
     {
-     "title": "Kyrie Irving (hand) misses game against Bucks",
-     "url": "https://www.nba.com/news/kyrie-irving-out-hand-against-bucks",
-     "source": "NBA.com"
+     "title": "Nasdaq 100 Forecast: NDX Set For Weekly Fall As AI Financing Worries Hit",
+     "url": "https://insurancenewsnet.com/oarticle/nasdaq-100-forecast-ndx-set-for-weekly-fall-as-ai-financing-worries-hit",
+     "source": "InsuranceNewsNet"
     }
    ]
   },
   {
-   "query": "phoenix suns vs detroit pistons",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Pistons vs. Suns Discussion: Game Time, TV, Odds, and More",
-     "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51775/pistons-vs-suns-discussion-game-time-tv-odds-and-more",
-     "source": "Detroit Bad Boys"
-    }
-   ]
-  },
-  {
-   "query": "celtics score",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Celtics Coach Mazzulla Reveals His MMA Fight Life",
-     "url": "https://www.yardbarker.com/nba/articles/celtics_coach_mazzulla_reveals_his_mma_fight_life/s1_17349_44720535",
-     "source": "Yardbarker"
-    }
-   ]
-  },
-  {
-   "query": "colorado",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Shrews you can use: First new land mammal discovered in U.S. in decades",
-     "url": "https://www.washingtonpost.com/nation/2026/12/16/shrews-you-can-use-first-new-land-mammal-discovered-us-decades/",
-     "source": "The Washington Post"
-    }
-   ]
-  },
-  {
-   "query": "anthony edwards",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "Anthony Edwards Participates in Shootaround on Wednesday - NBA News | Fantasy Basketball",
-     "url": "https://www.rotoballer.com/player-news/anthony-edwards-participates-in-wolves-shootaround-wednesday/2022980",
-     "source": "RotoBaller"
-    }
-   ]
-  },
-  {
-   "query": "stake",
+   "query": "49ers injury report",
    "traffic": "200+",
    "news": [
     {
-     "title": "Howard Lutnick Snaps Over Report Exposing Even More of His Corruption",
-     "url": "https://www.yahoo.com/news/politics/articles/howard-lutnick-snaps-over-report-182734344.html",
-     "source": "Yahoo"
+     "title": "49ers injury report: Deommodore Lenoir out vs. Chargers as Mike Evans, Deebo Samuel stay questionable",
+     "url": "https://lindyssports.com/nfl/san-francisco-49ers/49ers-injury-report-deommodore-lenoir-out-vs-chargers-as-mike-evans-deebo-samuel-stay-questionable",
+     "source": "Lyndy's Sports Annuals"
     }
    ]
   },
   {
-   "query": "usc women's basketball",
+   "query": "kaliningrad",
    "traffic": "200+",
    "news": [
     {
-     "title": "Miami (FL) vs. USC TV & Stream \u2013 Dec. 16",
-     "url": "https://sportssd.iheart.com/content/2026-12-16-miami-fl-vs-usc-tv-stream-dec-16/",
-     "source": "San Diego Sports 760"
+     "title": "Schmaler Korridor: F\u00fcr Putins Truppen ist der Landweg versperrt",
+     "url": "https://www.merkur.de/politik/versperrt-fuer-putins-truppen-ist-der-landweg-94634996.html",
+     "source": "Merkur.de"
     }
    ]
   },
   {
-   "query": "lindsay lohan",
+   "query": "brock purdy stats",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Brock Purdy's NFL MVP case validated by stats of former winners after 12 games",
+     "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-stats-2026-mvp-case/1989242/",
+     "source": "NBC Sports Bay Area & California"
+    }
+   ]
+  },
+  {
+   "query": "oreo",
    "traffic": "200+",
    "news": [
     {
-     "title": "Kathy Hilton Isn\u2019t Mad About the Lobster Salad",
-     "url": "https://www.thecut.com/article/kathy-hilton-isnt-mad-about-the-lobster-salad.html",
-     "source": "The Cut"
+     "title": "Oreo Leaked Logo: Fans Say Soulless, Writer Disagrees",
+     "url": "https://freeyork.org/branding/oreo-leaked-logo/",
+     "source": "freeyork"
     }
    ]
   },
   {
-   "query": "scottie barnes injury",
+   "query": "chargers schedule",
    "traffic": "500+",
    "news": [
     {
-     "title": "Raptors\u2019 Barnes leaves game after getting tangled with McLaughlin",
-     "url": "https://www.sportsnet.ca/nba/video/raptors-barnes-leaves-game-after-getting-tangled-with-mclaughlin/",
-     "source": "Sportsnet.ca"
+     "title": "Derwin James Jr. Activated from IR",
+     "url": "https://www.thefantasyfootballers.com/news/653750/-activated-from-ir/",
+     "source": "Fantasy Footballers Podcast"
     }
    ]
   },
   {
-   "query": "tim allen",
-   "traffic": "500+",
+   "query": "arkansas supreme court",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Kat Dennings Reunites with 2 Broke Girls Costar Beth Behrs in Shifting Gears First Look 9 Years After Sitcom Ended",
-     "url": "https://people.com/kat-dennings-reunites-2-broke-girls-costar-beth-behrs-shifting-gears-first-look-12353152",
-     "source": "People.com"
+     "title": "Arkansas chief justice faces bipartisan calls to resign over bar exam scandal",
+     "url": "https://arkansasadvocate.com/2026/12/17/arkansas-chief-justice-plans-to-empanel-grand-jury-to-probe-bar-exam-scores-scandal/",
+     "source": "Arkansas Advocate"
     }
    ]
   }
