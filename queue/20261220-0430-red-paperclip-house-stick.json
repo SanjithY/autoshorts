@@ -1,0 +1,74 @@
+{
+ "format": "stickman",
+ "post_after": "2026-12-19T04:26",
+ "kicker": "True story",
+ "theme": "story",
+ "topic_key": "stories",
+ "title": "He started with a paperclip. He ended with a house 📎🏠 #shorts",
+ "description": "Fourteen trades, about one year, zero money. The house was in Kipling, Saskatchewan, and the town held auditions for the movie role it got in return. Want the whole trade list? It's on Wikipedia (One red paperclip); more from My Modern Met.",
+ "hashtags": ["#truestory", "#redpaperclip", "#tradeup", "#money", "#shorts"],
+ "stock_query": "small town house prairie",
+ "scenes": [
+  {"type": "stick", "setting": "room", "title": "1 PAPERCLIP = 1 HOUSE?", "speaker": "a", "camera": "zoom_in",
+   "say": "He traded one red paperclip. A year later, he had a house.",
+   "actors": [
+    {"id": "a", "x": 0.4, "color": "#e63946", "outfit": "hoodie", "hair": "short", "hair_color": "#5a3a1a",
+     "do": [{"at": 0, "action": "think", "face": "neutral", "icon": "idea"}, {"at": 1.5, "action": "point", "face": "smug"}, {"at": 2.8, "action": "celebrate", "face": "happy", "icon": "!"}]}
+   ],
+   "props": [{"kind": "sign", "x": 0.78, "text": "RED PAPERCLIP", "color": "#e63946"}],
+   "fx": ["exclaim"]},
+  {"type": "stick", "setting": "city_day", "speaker": "a",
+   "say": "In twenty oh five, Kyle MacDonald swapped it for a fish pen. Then the pen for a doorknob.",
+   "actors": [
+    {"id": "a", "x": 0.15, "color": "#e63946", "outfit": "hoodie", "hair": "short", "hair_color": "#5a3a1a",
+     "do": [{"at": 0, "action": "walk", "to": 0.38}, {"at": 1.6, "action": "talk", "face": "happy"}, {"at": 3.4, "action": "shrug", "face": "neutral", "icon": "?"}]},
+    {"id": "b", "x": 0.72, "color": "#2e5bff", "outfit": "shirt", "hat": "glasses", "hair": "curly",
+     "do": [{"at": 0, "action": "wave", "face": "happy"}, {"at": 1.8, "action": "nod", "face": "smug"}]}
+   ],
+   "bubble": {"actor": "a", "text": "A DOORKNOB?"}},
+  {"type": "stick", "setting": "field", "speaker": "a", "camera": "pan",
+   "say": "The doorknob became a camp stove, a generator, an instant party, then a snowmobile.",
+   "actors": [
+    {"id": "a", "x": 0.25, "color": "#e63946", "outfit": "hoodie", "hair": "short", "hair_color": "#5a3a1a",
+     "do": [{"at": 0, "action": "count_money", "face": "neutral"}, {"at": 1.5, "action": "dance", "face": "happy", "icon": "music"}, {"at": 3.2, "action": "jump", "face": "happy"}]}
+   ],
+   "props": [{"kind": "sign", "x": 0.72, "text": "STOVE", "color": "#ffb703"},
+             {"kind": "sign", "x": 0.72, "text": "SNOWMOBILE", "color": "#06d6a0", "at": 2.6}],
+   "fx": ["speed_lines"]},
+  {"type": "stick", "setting": "city_day", "speaker": "a",
+   "say": "Then a trip, a box truck, a record deal, and a year of rent.",
+   "actors": [
+    {"id": "a", "x": 0.7, "color": "#e63946", "outfit": "hoodie", "hair": "short", "hair_color": "#5a3a1a",
+     "do": [{"at": 0, "action": "point", "face": "shock"}, {"at": 1.6, "action": "run", "to": 0.85, "face": "happy"}, {"at": 3.0, "action": "celebrate", "face": "happy"}]}
+   ],
+   "props": [{"kind": "car", "x": -0.3, "move_to": 0.35, "move_time": 2, "color": "#8d99ae"},
+             {"kind": "sign", "x": 0.2, "text": "1 YEAR RENT", "color": "#9b5de5", "at": 2.2}],
+   "fx": ["impact"], "camera": "punch"},
+  {"type": "stick", "setting": "stage", "speaker": "a",
+   "say": "He traded the rent for an afternoon with Alice Cooper, then that for a KISS snow globe.",
+   "actors": [
+    {"id": "a", "x": 0.45, "color": "#e63946", "outfit": "hoodie", "hair": "short", "hair_color": "#5a3a1a", "prop": "mic",
+     "do": [{"at": 0, "action": "dance2", "face": "happy", "icon": "music"}, {"at": 1.8, "action": "dance3", "face": "smug"}, {"at": 3.4, "action": "shocked", "face": "shock", "icon": "!"}]}
+   ],
+   "props": [{"kind": "sign", "x": 0.8, "text": "SNOW GLOBE", "color": "#00b4d8", "at": 3.0}],
+   "fx": ["confetti"]},
+  {"type": "stick", "setting": "room", "speaker": "c",
+   "say": "Actor Corbin Bernsen collects snow globes. He gave up a movie role for it.",
+   "actors": [
+    {"id": "c", "x": 0.6, "color": "#ffb703", "outfit": "suit", "hat": "tophat", "hair": "short",
+     "do": [{"at": 0, "action": "walk", "to": 0.55}, {"at": 1.4, "action": "explain", "face": "happy", "icon": "heart"}, {"at": 3.0, "action": "bow", "face": "smug"}]},
+    {"id": "a", "x": 0.25, "color": "#e63946", "outfit": "hoodie", "hair": "short", "hair_color": "#5a3a1a",
+     "do": [{"at": 0, "action": "idle"}, {"at": 2.4, "action": "nod", "face": "happy"}]}
+   ],
+   "props": [{"kind": "sign", "x": 0.88, "text": "MOVIE ROLE", "color": "#ff2e63"}],
+   "bubble": {"actor": "c", "text": "DEAL!"}},
+  {"type": "stick", "setting": "town", "title": "14 TRADES", "speaker": "a", "camera": "zoom_out",
+   "say": "Then a town in Saskatchewan traded a whole house for that role. Fourteen trades. What would you trade first?",
+   "actors": [
+    {"id": "a", "x": 0.4, "color": "#e63946", "outfit": "hoodie", "hair": "short", "hair_color": "#5a3a1a",
+     "do": [{"at": 0, "action": "shocked", "face": "shock", "icon": "!"}, {"at": 1.6, "action": "celebrate", "face": "happy"}, {"at": 3.6, "action": "point", "face": "smug", "icon": "?"}]}
+   ],
+   "props": [{"kind": "building", "x": 0.75}, {"kind": "sign", "x": 0.15, "text": "NEW HOME", "color": "#06d6a0", "at": 1.2}],
+   "fx": ["confetti"]}
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "format": "top_list",
+ "post_after": "2026-12-19T04:26",
+ "kicker": "Game Awards · results",
+ "title": "GTA 6 won 8 awards. One game stopped the sweep 🏆 #gta6 #shorts",
+ "description": "Game of the Year went to GTA 6, but the Ocarina of Time remake was the only nominee to take a category off it. Which result surprised you? Winners as reported by Game Informer and NPR.",
+ "hashtags": ["#gta6", "#thegameawards", "#zelda", "#witcher3", "#shorts"],
+ "theme": "gaming",
+ "topic_key": "gta6",
+ "scenes": [
+  {"type": "hook", "text": "GTA 6 almost swept", "highlight": ["swept"], "say": "GTA 6 won Game of the Year. But these three results were wild."},
+  {"type": "list_item", "n": 3, "text": "A 2015 game won", "highlight": ["2015"], "say": "Number three. Best Ongoing Game went to The Witcher 3. It came out in twenty fifteen.", "bg_hint": "street"},
+  {"type": "list_item", "n": 2, "text": "iShowSpeed beat every creator", "highlight": ["iShowSpeed"], "say": "Number two. Content Creator of the Year went to iShowSpeed.", "bg_hint": "beach"},
+  {"type": "list_item", "n": 1, "text": "8 wins from 9 nominations", "highlight": ["8"], "say": "Number one. GTA 6 won eight of its nine nominations.", "bg_hint": "police chase"},
+  {"type": "text", "text": "Its one loss? Zelda", "highlight": ["Zelda"], "sub": "Best Art Direction", "say": "The only one it lost was Best Art Direction, to the Zelda Ocarina of Time remake."},
+  {"type": "outro", "text": "Did GTA 6 deserve it?", "cta": "Comment below", "highlight": ["deserve"], "say": "Did GTA 6 deserve Game of the Year? Or was Zelda robbed?"}
+ ]
+}
