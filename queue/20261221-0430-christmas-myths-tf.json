@@ -41,7 +41,7 @@
     "FALSE"
    ],
    "answer": 1,
-   "say": "False. Red Santas were around decades earlier. Coke's famous ads only started in 1931, and they made that jolly look popular."
+   "say": "False. Red Santas existed decades earlier. Coke's ads only started in 1931. They just made that jolly look famous."
   },
   {
    "type": "quiz_q",
@@ -61,7 +61,7 @@
     "FALSE"
    ],
    "answer": 0,
-   "say": "True! In December 1965, two Gemini 6 astronauts secretly packed a tiny harmonica and sleigh bells, then played it from orbit."
+   "say": "True! In 1965, two Gemini 6 astronauts secretly packed a tiny harmonica and sleigh bells, and played it from orbit."
   },
   {
    "type": "outro",
@@ -70,7 +70,7 @@
    "highlight": [
     "both"
    ],
-   "say": "Did you get both right? Tell me in the comments."
+   "say": "Did you get both right? Tell me below."
   }
  ]
 }
