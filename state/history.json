@@ -582,6 +582,20 @@
      "privacy": "public"
     }
    ]
+  },
+  {
+   "time": "20261220-0112",
+   "format": "news_flash",
+   "title": "America just found a new mammal. It weighs less than a nickel #shorts",
+   "queue_file": "20261217-0430-colorado-shrew-news.json",
+   "results": [
+    {
+     "platform": "youtube",
+     "id": "aCE6mRlrGrc",
+     "url": "https://youtube.com/shorts/aCE6mRlrGrc",
+     "privacy": "public"
+    }
+   ]
   }
  ],
  "used_urls": [
