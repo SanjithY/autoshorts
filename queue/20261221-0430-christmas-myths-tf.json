@@ -1,0 +1,76 @@
+{
+ "format": "myth_or_fact",
+ "post_after": "2026-12-20T04:24",
+ "kicker": "Christmas · true or false",
+ "theme": "space",
+ "topic_key": "christmas",
+ "stock_query": "christmas lights night snow",
+ "title": "Coca-Cola made Santa red? Not quite 🎅 #shorts",
+ "description": "A Christmas fact check with a space twist. Bonus: the astronauts tied their instruments to the cabin wall with dental floss and Velcro, and both now belong to the Smithsonian. Read more: Smithsonian National Air and Space Museum, Smithsonian Magazine, Snopes, Ripley's and Coca-Cola's own FAQ.",
+ "hashtags": [
+  "#christmas",
+  "#santa",
+  "#space",
+  "#mythbusting",
+  "#shorts"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "One of these is FAKE",
+   "highlight": [
+    "FAKE"
+   ],
+   "say": "Two Christmas facts. Only one is real."
+  },
+  {
+   "type": "quiz_q",
+   "question": "Coca-Cola gave Santa his red suit",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 1,
+   "say": "Coca-Cola invented Santa's red suit. True or false?"
+  },
+  {
+   "type": "quiz_a",
+   "question": "Coca-Cola gave Santa his red suit",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 1,
+   "say": "False. Red Santas were around decades earlier. Coke's famous ads only started in 1931, and they made that jolly look popular."
+  },
+  {
+   "type": "quiz_q",
+   "question": "Jingle Bells was played in space",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "say": "The first song ever played in space was Jingle Bells. True or false?"
+  },
+  {
+   "type": "quiz_a",
+   "question": "Jingle Bells was played in space",
+   "options": [
+    "TRUE",
+    "FALSE"
+   ],
+   "answer": 0,
+   "say": "True! In December 1965, two Gemini 6 astronauts secretly packed a tiny harmonica and sleigh bells, then played it from orbit."
+  },
+  {
+   "type": "outro",
+   "text": "Did you get both?",
+   "cta": "Comment below",
+   "highlight": [
+    "both"
+   ],
+   "say": "Did you get both right? Tell me in the comments."
+  }
+ ]
+}
