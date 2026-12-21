@@ -1,0 +1,21 @@
+{
+ "format": "quiz",
+ "post_after": "2026-12-21T04:26",
+ "kicker": "GTA · origins quiz",
+ "theme": "gaming",
+ "topic_key": "gta6",
+ "stock_query": "retro arcade neon city",
+ "title": "Can you guess what GTA was called before GTA? 🚓 #shorts",
+ "description": "Before Vice City and Los Santos, GTA was a top-down game that nearly got cancelled. Designer Gary Penn later said the game was 'fundamentally broken' until the cop bug showed up. What was your first GTA? Read more: PC Gamer, GameSpot, GamesRadar's making-of feature, The Escapist and The Courier (Dundee).",
+ "hashtags": ["#gta", "#gta6", "#gamingtrivia", "#quiz", "#shorts"],
+ "scenes": [
+  {"type": "hook", "text": "Only OG fans get 3/3", "highlight": ["3/3"], "say": "Three questions about the very first GTA. Ready?"},
+  {"type": "quiz_q", "question": "Where was the first GTA made?", "options": ["California", "Scotland", "Japan"], "answer": 1, "say": "Where was the first GTA made?", "bg_hint": "city"},
+  {"type": "quiz_a", "question": "Where was the first GTA made?", "options": ["California", "Scotland", "Japan"], "answer": 1, "say": "Scotland. A studio in Dundee called DMA Design built it.", "bg_hint": "city"},
+  {"type": "quiz_q", "question": "Its original name was...", "options": ["Race'n'Chase", "Cop Wars", "Car Thief"], "answer": 0, "say": "Before it was GTA, it had another name. Which one?", "bg_hint": "drive"},
+  {"type": "quiz_a", "question": "Its original name was...", "options": ["Race'n'Chase", "Cop Wars", "Car Thief"], "answer": 0, "say": "Race and Chase. A cops and robbers game.", "bg_hint": "drive"},
+  {"type": "quiz_q", "question": "The cops ramming you started as...", "options": ["A movie idea", "A fan request", "A bug"], "answer": 2, "say": "Last one. Where did the crazy cops come from?", "bg_hint": "police chase"},
+  {"type": "quiz_a", "question": "The cops ramming you started as...", "options": ["A movie idea", "A fan request", "A bug"], "answer": 2, "say": "A bug. Police cars kept trying to run players off the road, and it was so fun they kept it.", "bg_hint": "police chase"},
+  {"type": "outro", "text": "What was your first GTA?", "cta": "Comment it", "highlight": ["first"], "say": "How many did you get? And what was your first GTA?"}
+ ]
+}
