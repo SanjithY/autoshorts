@@ -1,0 +1,59 @@
+{
+ "format": "stat_shock",
+ "post_after": "2026-12-22T04:29",
+ "kicker": "Space · Christmas supermoon",
+ "theme": "space",
+ "topic_key": "supermoon",
+ "stock_query": "full moon night sky",
+ "title": "Santa's moon is the closest one in almost 9 years 🌕 #shorts",
+ "description": "December's Cold Moon peaked at 8:28 p.m. ET on Dec 23, the night before Christmas Eve, and it's the closest full moon since January 2018. Did you catch it? Info from National Geographic, Fox Weather, IFLScience and Sky at Night Magazine.",
+ "hashtags": ["#supermoon", "#coldmoon", "#space", "#christmas", "#shorts"],
+ "scenes": [
+  {
+   "type": "hook",
+   "text": "The BIGGEST moon since 2018",
+   "highlight": ["BIGGEST", "2018"],
+   "say": "This Christmas, the Moon came closer than it has in almost nine years."
+  },
+  {
+   "type": "stat",
+   "value": 221667,
+   "suffix": " mi",
+   "decimals": 0,
+   "label": "Earth to Moon",
+   "sub": "at the Dec 23 full moon",
+   "say": "At December's full moon, it was about two hundred twenty one thousand, six hundred sixty seven miles away."
+  },
+  {
+   "type": "bars",
+   "title": "Distance to the Moon",
+   "items": [
+    {"label": "Average", "value": 238855, "display": "238,855 mi"},
+    {"label": "Christmas", "value": 221667, "display": "221,667 mi"}
+   ],
+   "highlight": 1,
+   "say": "That's roughly seventeen thousand miles closer than average."
+  },
+  {
+   "type": "text",
+   "text": "Up to 14% bigger",
+   "highlight": ["14%"],
+   "sub": "and up to 30% brighter",
+   "say": "NASA says a supermoon can look up to fourteen percent bigger and thirty percent brighter than the smallest full moon."
+  },
+  {
+   "type": "text",
+   "text": "Closest since January 2018",
+   "highlight": ["2018"],
+   "sub": "the Cold Moon of December",
+   "say": "It's the biggest, brightest full moon of the year, and the closest one since January twenty eighteen."
+  },
+  {
+   "type": "outro",
+   "text": "Did you see it?",
+   "cta": "Comment below",
+   "highlight": ["see"],
+   "say": "So, did you look up this Christmas? Tell me where you watched it."
+  }
+ ]
+}
