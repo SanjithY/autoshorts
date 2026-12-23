@@ -1,0 +1,71 @@
+{
+ "format": "stickman",
+ "post_after": "2026-12-23T04:30",
+ "kicker": "True story",
+ "theme": "story",
+ "topic_key": "stories",
+ "title": "Millions of families in Japan eat KFC for Christmas. Why? 🍗 #shorts",
+ "description": "No turkey, just a bucket. Who actually came up with the idea is still argued about, but the 1974 'Kentucky for Christmas' ads made it stick, and people now reserve their bucket weeks ahead. What's your family's Christmas dinner? Info from CNN Travel, SBS News, Fortune and a BBC report.",
+ "hashtags": ["#truestory", "#japan", "#christmas", "#kfc", "#shorts"],
+ "stock_query": "tokyo christmas lights street",
+ "scenes": [
+  {"type": "stick", "setting": "city_night", "title": "CHRISTMAS = KFC?", "speaker": "a", "camera": "zoom_in",
+   "say": "In Japan, Christmas dinner is a bucket of fried chicken. Because of an ad.",
+   "actors": [
+    {"id": "a", "x": 0.4, "color": "#e63946", "outfit": "hoodie", "hair": "short", "hair_color": "#1a1a1a",
+     "do": [{"at": 0, "action": "walk", "to": 0.45}, {"at": 1.4, "action": "celebrate", "face": "happy", "icon": "heart"}, {"at": 2.8, "action": "point", "face": "smug"}]}
+   ],
+   "props": [{"kind": "sign", "x": 0.8, "text": "FRIED CHICKEN", "color": "#ff2e63"}],
+   "fx": ["exclaim"]},
+  {"type": "stick", "setting": "town", "speaker": "b",
+   "say": "Back in the seventies, Christmas wasn't a big family holiday there. There was no turkey tradition.",
+   "actors": [
+    {"id": "b", "x": 0.35, "color": "#2e5bff", "outfit": "shirt", "hat": "glasses", "hair": "bun",
+     "do": [{"at": 0, "action": "look", "face": "neutral", "icon": "?"}, {"at": 1.8, "action": "shrug", "face": "neutral"}, {"at": 3.4, "action": "think", "face": "neutral"}]},
+    {"id": "c", "x": 0.7, "color": "#06d6a0", "outfit": "vest", "hair": "spiky",
+     "do": [{"at": 0, "action": "idle"}, {"at": 2.2, "action": "shrug", "face": "neutral", "icon": "?"}]}
+   ],
+   "bubble": {"actor": "b", "text": "TURKEY? WHERE?"}},
+  {"type": "stick", "setting": "room", "speaker": "d",
+   "say": "Nobody fully agrees who had the idea. One story credits a store manager.",
+   "actors": [
+    {"id": "d", "x": 0.45, "color": "#ffb703", "outfit": "uniform", "hat": "cap", "hair": "short",
+     "do": [{"at": 0, "action": "think", "face": "neutral"}, {"at": 1.6, "action": "jump", "face": "happy", "icon": "idea"}, {"at": 3.0, "action": "explain", "face": "smug"}]}
+   ],
+   "fx": ["sweat"], "camera": "punch"},
+  {"type": "stick", "setting": "news_desk", "speaker": "d",
+   "say": "But in nineteen seventy four, KFC launched its Kentucky for Christmas campaign.",
+   "actors": [
+    {"id": "d", "x": 0.35, "color": "#ffb703", "outfit": "uniform", "hat": "cap", "hair": "short",
+     "do": [{"at": 0, "action": "point", "face": "happy"}, {"at": 1.8, "action": "count_money", "face": "smug", "icon": "money"}]}
+   ],
+   "props": [{"kind": "tv", "x": 0.72, "text": "KENTUCKY FOR XMAS", "color": "#e63946"}],
+   "fx": ["impact"]},
+  {"type": "stick", "setting": "city_night", "speaker": "a", "camera": "pan",
+   "say": "It worked. Families now reserve their buckets weeks ahead, and the lines still wrap around stores.",
+   "actors": [
+    {"id": "a", "x": 0.15, "color": "#e63946", "outfit": "hoodie", "hair": "short", "hair_color": "#1a1a1a",
+     "do": [{"at": 0, "action": "run", "to": 0.3, "face": "shock"}, {"at": 1.6, "action": "phone", "face": "neutral"}, {"at": 3.2, "action": "facepalm", "face": "sad", "icon": "sweat"}]},
+    {"id": "b", "x": 0.5, "color": "#2e5bff", "outfit": "shirt", "hat": "glasses", "hair": "bun",
+     "do": [{"at": 0, "action": "idle"}, {"at": 2.0, "action": "look", "face": "neutral"}]},
+    {"id": "c", "x": 0.7, "color": "#06d6a0", "outfit": "vest", "hair": "spiky",
+     "do": [{"at": 0, "action": "idle"}, {"at": 2.6, "action": "sit", "face": "sad", "icon": "zzz"}]}
+   ],
+   "props": [{"kind": "sign", "x": 0.9, "text": "SOLD OUT", "color": "#ff2e63", "at": 2.4}]},
+  {"type": "stick", "setting": "stage", "speaker": "d",
+   "say": "An estimated three to four million families do it every year. The Colonel statues even dress as Santa.",
+   "actors": [
+    {"id": "d", "x": 0.45, "color": "#ffb703", "outfit": "uniform", "hat": "cap", "hair": "short",
+     "do": [{"at": 0, "action": "dance", "face": "happy", "icon": "music"}, {"at": 1.8, "action": "dance2", "face": "smug"}, {"at": 3.4, "action": "celebrate", "face": "happy"}]}
+   ],
+   "props": [{"kind": "sign", "x": 0.82, "text": "3-4 MILLION", "color": "#06d6a0"}],
+   "fx": ["confetti"]},
+  {"type": "stick", "setting": "room", "title": "WHAT'S YOURS?", "speaker": "a", "camera": "zoom_out",
+   "say": "One ad, and fried chicken became Christmas. What's on your table this year?",
+   "actors": [
+    {"id": "a", "x": 0.4, "color": "#e63946", "outfit": "hoodie", "hair": "short", "hair_color": "#1a1a1a",
+     "do": [{"at": 0, "action": "sit", "face": "happy", "icon": "heart"}, {"at": 1.8, "action": "laugh", "face": "happy"}, {"at": 3.2, "action": "point", "face": "smug", "icon": "?"}]}
+   ],
+   "fx": ["confetti"]}
+ ]
+}
