@@ -1,103 +1,103 @@
 {
- "ts": 1798067952.883575,
- "updated": "2026-12-23 23:19 UTC",
+ "ts": 1798149817.4305124,
+ "updated": "2026-12-24 22:03 UTC",
  "google_trends": [
   {
-   "query": "oregon state basketball",
+   "query": "dow jones industrial average",
+   "traffic": "10000+",
+   "news": [
+    {
+     "title": "US stocks rise to the finish of a second straight winning week",
+     "url": "https://apnews.com/article/stocks-markets-us-china-tech-oil-trade-ceabc709c06e206927e661735bf34927",
+     "source": "AP News"
+    }
+   ]
+  },
+  {
+   "query": "ksenia rakhmanchik",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Second Wisconsin volleyball transfer seemingly joins Big Ten rival",
+     "url": "https://sports.yahoo.com/college-sports/articles/second-wisconsin-volleyball-transfer-seemingly-123103980.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "query": "subway",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Police Say Man Was Fatally Attacked on Subway in Late November",
+     "url": "https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html",
+     "source": "The New York Times"
+    }
+   ]
+  },
+  {
+   "query": "tank dell",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Tank Dell leads Texans WRs in loss to Jaguars",
+     "url": "https://www.fantasypros.com/nfl/news/628393/tank-dell-leads-texans-wrs-loss-to-jaguars.php",
+     "source": "FantasyPros"
+    }
+   ]
+  },
+  {
+   "query": "michael lewis",
    "traffic": "500+",
    "news": [
     {
-     "title": "How to Watch Oregon State Beavers vs. Santa Clara Broncos: Live Stream or on TV",
-     "url": "https://www.bleachernation.com/how-to-watch/2026/12/23/how-to-watch-oregon-state-beavers-vs-santa-clara-broncos-live-stream-or-on-tv/",
-     "source": "Bleacher Nation"
+     "title": "HOLIDAY SALE: Around the World Cup in 40 Years book for your favorite soccer fan",
+     "url": "https://www.frontrowsoccer.com/2026/12/24/holiday-sale-around-the-world-cup-in-40-years-book-for-your-favorite-soccer-fan/",
+     "source": "Front Row Soccer"
     }
    ]
   },
   {
-   "query": "where is the armed forces bowl played",
+   "query": "martin short",
    "traffic": "200+",
    "news": [
     {
-     "title": "What Can James Franklin's Bowl History Tell Us About This Year's Military Bowl?",
-     "url": "https://www.si.com/college/virginiatech/football/what-can-james-franklin-s-bowl-history-tell-us-about-this-year-s-military-bowl-01mag8869c9n",
-     "source": "Sports Illustrated"
+     "title": "\u2018Only Murders\u2019 cast on Robert Pattinson\u2019s Bond casting: \u2018Left-field choice\u2019",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/only-murders-cast-robert-pattinson-153000812.html",
+     "source": "Yahoo"
     }
    ]
   },
   {
-   "query": "servicio de control de inmigraci\u00f3n y aduanas",
-   "traffic": "5000+",
-   "news": [
-    {
-     "title": "El venezolano que recibi\u00f3 un disparo del ICE en Austin es liberado del centro de detenci\u00f3n",
-     "url": "https://elpais.com/us/migracion/2026-12-23/el-venezolano-que-recibio-un-disparo-del-ice-en-austin-es-liberado-del-centro-de-detencion.html",
-     "source": "EL PA\u00cdS"
-    }
-   ]
-  },
-  {
-   "query": "troy aikman roger goodell calls",
+   "query": "benihana",
    "traffic": "200+",
    "news": [
     {
-     "title": "Christian Gonzalez was fined for hit on Patrick Mahomes on Chiefs\u2019 final offensive play",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-gonzalez-was-fined-for-hit-on-patrick-mahomes-on-chiefs-final-offensive-play",
-     "source": "NBC Sports"
+     "title": "Benihana to open new fast casual concept in California mall",
+     "url": "https://www.sfgate.com/food/article/california-benihana-express-22594064.php",
+     "source": "SFGATE"
     }
    ]
   },
   {
-   "query": "northern lights forecast wednesday",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Will we ever be able to accurately predict the northern lights?",
-     "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
-     "source": "Space"
-    }
-   ]
-  },
-  {
-   "query": "taylor sheridan military thriller netflix",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Tulsa King Scores 439 Million Streaming Minutes in Seven Weeks",
-     "url": "https://demokratis.co.id/en/tulsa-king-streaming-success",
-     "source": "Demokratis.co.id"
-    }
-   ]
-  },
-  {
-   "query": "davante adams",
+   "query": "openai rogue ai story debunked",
    "traffic": "1000+",
    "news": [
     {
-     "title": "Davante Adams (hamstring) limited Tuesday",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-22/davante-adams-hamstring-limited-tuesday",
-     "source": "NBC Sports"
+     "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+     "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+     "source": "The New York Times"
     }
    ]
   },
   {
-   "query": "ewan mcgregor",
-   "traffic": "500+",
+   "query": "brooke rollins christmas message ruling",
+   "traffic": "1000+",
    "news": [
     {
-     "title": "Ewan McGregor helps serve Christmas dinner to Glasgow families and young people",
-     "url": "https://www.heraldscotland.com/news/26842860.ewan-mcgregor-serves-christmas-dinner-glasgow-youth-project/",
-     "source": "The Herald"
-    }
-   ]
-  },
-  {
-   "query": "taylor sheridan landman season 3",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Taylor Sheridan\u2019s Landman Season 3 Release Month Reportedly Confirmed",
-     "url": "https://screenrant.com/taylor-sheridan-landman-season-3-release-month-confirmed-report/",
-     "source": "ScreenRant"
+     "title": "San Francisco judge accused of stealing \u2018true meaning of Christmas\u2019 by barring holiday emails",
+     "url": "https://www.sfchronicle.com/politics/article/san-francisco-judge-accused-stealing-true-22595891.php",
+     "source": "San Francisco Chronicle"
     }
    ]
   }
