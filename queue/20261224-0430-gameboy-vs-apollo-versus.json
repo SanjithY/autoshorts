@@ -1,0 +1,22 @@
+{
+ "format": "versus",
+ "post_after": "2026-12-24T04:30",
+ "kicker": "Tech · Game Boy vs Apollo 11",
+ "theme": "tech",
+ "stock_query": "retro handheld game console",
+ "title": "A Game Boy had more memory than the Moon landing computer 🎮🚀 #shorts",
+ "description": "Twenty years after Apollo 11, Nintendo put double the working memory in your pocket for $89.99. Would you trust one to fly you to the Moon? Read more: Wikipedia's Apollo Guidance Computer page, NASA's Computers in Spaceflight history, Ken Shirriff's teardown blog, Copetti's Game Boy architecture write-up and PBS NewsHour.",
+ "hashtags": ["#gameboy", "#apollo11", "#nintendo", "#retrogaming", "#shorts"],
+ "scenes": [
+  {"type": "hook", "text": "Game Boy vs MOON computer", "highlight": ["MOON"], "say": "Your old Game Boy had more memory than the computer that landed on the Moon."},
+  {"type": "versus", "left": "Apollo 11", "right": "Game Boy", "rows": [
+    {"label": "Year", "l": "1969", "r": "1989"},
+    {"label": "Working memory", "l": "~4 KB", "r": "8 KB"},
+    {"label": "Weight", "l": "32 kg", "r": "220 g"}
+   ], "say": "Apollo's guidance computer had about four kilobytes of working memory. The Game Boy had eight."},
+  {"type": "stat", "value": 70, "decimals": 0, "suffix": " lb", "label": "Apollo computer weight", "sub": "a Game Boy: under half a pound", "say": "The Apollo computer weighed seventy pounds. A Game Boy weighs less than half a pound."},
+  {"type": "text", "text": "Its software was WOVEN", "highlight": ["WOVEN"], "sub": "copper wire through magnetic cores", "say": "And its programs were woven by hand, threading copper wire through tiny magnetic rings."},
+  {"type": "text", "text": "Two flew on every Moon trip", "highlight": ["Two"], "sub": "one in each spacecraft", "say": "Still, it got astronauts to the Moon and back. Every Moon flight carried two of them."},
+  {"type": "outro", "text": "Could a Game Boy do it?", "cta": "Comment below", "highlight": ["Game Boy"], "say": "So, could a Game Boy fly you to the Moon? Tell me below."}
+ ]
+}
