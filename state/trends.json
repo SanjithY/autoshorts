@@ -1,103 +1,114 @@
 {
- "ts": 1798149817.4305124,
- "updated": "2026-12-24 22:03 UTC",
+ "ts": 1798242089.573277,
+ "updated": "2026-12-25 23:41 UTC",
  "google_trends": [
   {
-   "query": "dow jones industrial average",
-   "traffic": "10000+",
+   "query": "flights canceled",
+   "traffic": "500000+",
    "news": [
     {
-     "title": "US stocks rise to the finish of a second straight winning week",
-     "url": "https://apnews.com/article/stocks-markets-us-china-tech-oil-trade-ceabc709c06e206927e661735bf34927",
-     "source": "AP News"
+     "title": "Potent US Christmas storm knocks out power and disrupts travel",
+     "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
+     "source": "The Guardian"
     }
    ]
   },
   {
-   "query": "ksenia rakhmanchik",
-   "traffic": "200+",
+   "query": "ty johnson",
+   "traffic": "500+",
    "news": [
     {
-     "title": "Second Wisconsin volleyball transfer seemingly joins Big Ten rival",
-     "url": "https://sports.yahoo.com/college-sports/articles/second-wisconsin-volleyball-transfer-seemingly-123103980.html",
+     "title": "Broncos vs. Bills second quarter recap",
+     "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-bills-second-quarter-230725528.html",
      "source": "Yahoo Sports"
     }
    ]
   },
   {
-   "query": "subway",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "Police Say Man Was Fatally Attacked on Subway in Late November",
-     "url": "https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html",
-     "source": "The New York Times"
-    }
-   ]
-  },
-  {
-   "query": "tank dell",
+   "query": "tacko fall",
    "traffic": "200+",
    "news": [
     {
-     "title": "Tank Dell leads Texans WRs in loss to Jaguars",
-     "url": "https://www.fantasypros.com/nfl/news/628393/tank-dell-leads-texans-wrs-loss-to-jaguars.php",
-     "source": "FantasyPros"
+     "title": "Watch: Tacko left a scratch on Adams\u2019 neck",
+     "url": "https://www.yardbarker.com/nba/articles/watch_tacko_left_a_scratch_on_adams_neck/s1_15653_44755228",
+     "source": "Yardbarker"
     }
    ]
   },
   {
-   "query": "michael lewis",
-   "traffic": "500+",
-   "news": [
-    {
-     "title": "HOLIDAY SALE: Around the World Cup in 40 Years book for your favorite soccer fan",
-     "url": "https://www.frontrowsoccer.com/2026/12/24/holiday-sale-around-the-world-cup-in-40-years-book-for-your-favorite-soccer-fan/",
-     "source": "Front Row Soccer"
-    }
-   ]
-  },
-  {
-   "query": "martin short",
+   "query": "timothy olyphant",
    "traffic": "200+",
    "news": [
     {
-     "title": "\u2018Only Murders\u2019 cast on Robert Pattinson\u2019s Bond casting: \u2018Left-field choice\u2019",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/only-murders-cast-robert-pattinson-153000812.html",
+     "title": "Walton Goggins\u2019 6-Part Crime Masterpiece Delivers the Perfect Blend of Action & Drama",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/walton-goggins-6-part-crime-150016982.html",
      "source": "Yahoo"
     }
    ]
   },
   {
-   "query": "benihana",
+   "query": "druski",
    "traffic": "200+",
    "news": [
     {
-     "title": "Benihana to open new fast casual concept in California mall",
-     "url": "https://www.sfgate.com/food/article/california-benihana-express-22594064.php",
-     "source": "SFGATE"
+     "title": "From Pulpit Profit to Constitutional Power:",
+     "url": "https://chicagocrusader.com/from-pulpit-profit-to-constitutional-power/",
+     "source": "The Chicago Crusader"
     }
    ]
   },
   {
-   "query": "openai rogue ai story debunked",
-   "traffic": "1000+",
+   "query": "kevin hart",
+   "traffic": "500+",
    "news": [
     {
-     "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-     "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-     "source": "The New York Times"
+     "title": "Kevin Hart Jokes He's \u2018Gotten Close' to Swinging at Dwayne \u2018The Rock' Johnson: \u2018A Good Old-Fashioned Fight'",
+     "url": "https://ca.style.yahoo.com/kevin-hart-jokes-hes-gotten-173354108.html",
+     "source": "Yahoo Lifestyle Canada"
     }
    ]
   },
   {
-   "query": "brooke rollins christmas message ruling",
-   "traffic": "1000+",
+   "query": "jake laravia",
+   "traffic": "200+",
    "news": [
     {
-     "title": "San Francisco judge accused of stealing \u2018true meaning of Christmas\u2019 by barring holiday emails",
-     "url": "https://www.sfchronicle.com/politics/article/san-francisco-judge-accused-stealing-true-22595891.php",
-     "source": "San Francisco Chronicle"
+     "title": "Lakers coach points to starter\u2019s \u2018massive\u2019 body part for clutch defense",
+     "url": "https://sports.yahoo.com/nba/articles/lakers-coach-points-starter-massive-045503585.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "query": "adem bona",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "With rookie Caleb Wilson close to a return the Bulls are hard to define",
+     "url": "https://chicago.suntimes.com/bulls/2026/12/25/with-rookie-caleb-wilson-close-bulls-hard-to-define",
+     "source": "Chicago Sun-Times"
+    }
+   ]
+  },
+  {
+   "query": "nba all star voting",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "2027 NBA All-Star Frequently Asked Questions",
+     "url": "https://www.nba.com/news/nba-all-star-faq-2027",
+     "source": "NBA.com"
+    }
+   ]
+  },
+  {
+   "query": "aus vs nz",
+   "traffic": "5000+",
+   "news": [
+    {
+     "title": "New Zealand back at MCG for grander Boxing Day Test memories",
+     "url": "https://www.cricbuzz.com/cricket-news/141432/new-zealand-return-to-mcg-for-grander-boxing-day-test-memories-cricbuzzcom",
+     "source": "Cricbuzz"
     }
    ]
   }
