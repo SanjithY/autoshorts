@@ -1,114 +1,103 @@
 {
- "ts": 1798242089.573277,
- "updated": "2026-12-25 23:41 UTC",
+ "ts": 1798328818.8082156,
+ "updated": "2026-12-26 23:46 UTC",
  "google_trends": [
   {
-   "query": "flights canceled",
-   "traffic": "500000+",
+   "query": "landon dupont",
+   "traffic": "200+",
    "news": [
     {
-     "title": "Potent US Christmas storm knocks out power and disrupts travel",
-     "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
-     "source": "The Guardian"
+     "title": "\u2018Happened in a blink of an eye\u2019: Schultz ready to join Canada\u2019s exclusive World Junior club",
+     "url": "https://www.tsn.ca/world-juniors/article/happened-in-a-blink-of-an-eye-schultz-ready-to-join-canadas-exclusive-world-junior-club/",
+     "source": "TSN"
     }
    ]
   },
   {
-   "query": "ty johnson",
+   "query": "lioness netflix",
    "traffic": "500+",
    "news": [
     {
-     "title": "Broncos vs. Bills second quarter recap",
-     "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-bills-second-quarter-230725528.html",
-     "source": "Yahoo Sports"
+     "title": "Trinity Ending Explained: Preston\u2019s Fate, Katherine\u2019s Father and the Treason Charge",
+     "url": "https://adigitalboom.com/culture/trinity-ending-explained/",
+     "source": "Digital Boom"
     }
    ]
   },
   {
-   "query": "tacko fall",
-   "traffic": "200+",
+   "query": "dexter lawrence",
+   "traffic": "1000+",
    "news": [
     {
-     "title": "Watch: Tacko left a scratch on Adams\u2019 neck",
-     "url": "https://www.yardbarker.com/nba/articles/watch_tacko_left_a_scratch_on_adams_neck/s1_15653_44755228",
-     "source": "Yardbarker"
+     "title": "Giants' Christmas Naughty List: Dexter Lawrence and the Grinches of 2026",
+     "url": "https://gmenhq.com/new-york-giants-christmas-naughty-list-dexter-lawrence-grinches-of-2026",
+     "source": "GMEN HQ"
     }
    ]
   },
   {
-   "query": "timothy olyphant",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "Walton Goggins\u2019 6-Part Crime Masterpiece Delivers the Perfect Blend of Action & Drama",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/walton-goggins-6-part-crime-150016982.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "query": "druski",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "From Pulpit Profit to Constitutional Power:",
-     "url": "https://chicagocrusader.com/from-pulpit-profit-to-constitutional-power/",
-     "source": "The Chicago Crusader"
-    }
-   ]
-  },
-  {
-   "query": "kevin hart",
+   "query": "denny hamlin",
    "traffic": "500+",
    "news": [
     {
-     "title": "Kevin Hart Jokes He's \u2018Gotten Close' to Swinging at Dwayne \u2018The Rock' Johnson: \u2018A Good Old-Fashioned Fight'",
-     "url": "https://ca.style.yahoo.com/kevin-hart-jokes-hes-gotten-173354108.html",
-     "source": "Yahoo Lifestyle Canada"
+     "title": "NASCAR\u2019s 50 most memorable moments of 2026",
+     "url": "https://www.motorsport.com/nascar-cup/news/nascars-50-most-memorable-moments-of-2026/10884301/",
+     "source": "Motorsport.com"
     }
    ]
   },
   {
-   "query": "jake laravia",
+   "query": "bozoma saint john honeymoon fall",
    "traffic": "200+",
    "news": [
     {
-     "title": "Lakers coach points to starter\u2019s \u2018massive\u2019 body part for clutch defense",
-     "url": "https://sports.yahoo.com/nba/articles/lakers-coach-points-starter-massive-045503585.html",
-     "source": "Yahoo Sports"
+     "title": "Andy Cohen gives update on \u2018RHOBH\u2019 star Bozoma Saint John\u2019s recovery following \u2018unthinkable\u2019 3-story fall",
+     "url": "https://pagesix.com/2026/12/21/celebrity-news/andy-cohen-gives-update-on-rhobh-star-bozoma-saint-johns-recovery-following-unthinkable-3-story-fall/",
+     "source": "Page Six"
     }
    ]
   },
   {
-   "query": "adem bona",
-   "traffic": "200+",
+   "query": "red wings vs predators",
+   "traffic": "2000+",
    "news": [
     {
-     "title": "With rookie Caleb Wilson close to a return the Bulls are hard to define",
-     "url": "https://chicago.suntimes.com/bulls/2026/12/25/with-rookie-caleb-wilson-close-bulls-hard-to-define",
-     "source": "Chicago Sun-Times"
+     "title": "Live: Wild look to rebound vs. Jets after worst loss of NHL season",
+     "url": "https://www.startribune.com/minnesota-wild-winnipeg-jets-score-today-quinn-highes-news-kirill-kaprizov-jesper-wallstedt-stats/601918924",
+     "source": "Star Tribune"
     }
    ]
   },
   {
-   "query": "nba all star voting",
-   "traffic": "200+",
+   "query": "islanders vs bruins",
+   "traffic": "2000+",
    "news": [
     {
-     "title": "2027 NBA All-Star Frequently Asked Questions",
-     "url": "https://www.nba.com/news/nba-all-star-faq-2027",
-     "source": "NBA.com"
+     "title": "Islanders' Matthew Schaefer sets defenseman marks with 2 goals in 2 shifts",
+     "url": "https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records",
+     "source": "ESPN"
     }
    ]
   },
   {
-   "query": "aus vs nz",
-   "traffic": "5000+",
+   "query": "penguins vs hurricanes",
+   "traffic": "2000+",
    "news": [
     {
-     "title": "New Zealand back at MCG for grander Boxing Day Test memories",
-     "url": "https://www.cricbuzz.com/cricket-news/141432/new-zealand-return-to-mcg-for-grander-boxing-day-test-memories-cricbuzzcom",
-     "source": "Cricbuzz"
+     "title": "Game Preview: Pittsburgh Penguins @ Carolina Hurricanes 12/26/2026",
+     "url": "https://www.pensburgh.com/penguins-lines-game-time-watch/84884/game-preview-pittsburgh-penguins-carolina-hurricanes-12-26-2026",
+     "source": "PensBurgh"
+    }
+   ]
+  },
+  {
+   "query": "january weather forecast",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "January looking like a \u2018winter month\u2019 for Montreal, even if it\u2019s warmer than normal",
+     "url": "https://montrealgazette.com/news/weather/weather-montreal-january-2027-winter/",
+     "source": "Montreal Gazette"
     }
    ]
   }
