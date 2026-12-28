@@ -694,6 +694,20 @@
      "privacy": "public"
     }
    ]
+  },
+  {
+   "time": "20261228-0257",
+   "format": "news_flash",
+   "title": "Just Got GTA 6 for Christmas? Here\u2019s Everything You Need to Do in Chapter 1 #gta6 #shorts",
+   "queue_file": null,
+   "results": [
+    {
+     "platform": "youtube",
+     "id": "3zeDRVQIezg",
+     "url": "https://youtube.com/shorts/3zeDRVQIezg",
+     "privacy": "public"
+    }
+   ]
   }
  ],
  "used_urls": [
@@ -706,7 +720,8 @@
   "https://bing.com/news/item/54321",
   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03c9e17548437a83ffc42acc3f7d80&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2frockstar-games%2fgta-6-players-can-t-stop-doomscrolling-in-the-game-art-really-does-imitate-life%2far-AA2hXD0P&c=2952704698335652465&mkt=en-us",
   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03d427efaa496193c7c9d033c696f6&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2frockstar-games%2fgta-6-players-can-t-stop-doomscrolling-in-the-game-art-really-does-imitate-life%2far-AA2hXD0P&c=2952704698335652465&mkt=en-us",
-  "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b04d9df83ec478b82eee071b078eb05&url=https%3a%2f%2fwww.pcmag.com%2fnews%2fgta-6-pc-rumors-whats-real-whats-just-hype&c=7854095666630727070&mkt=en-us"
+  "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b04d9df83ec478b82eee071b078eb05&url=https%3a%2f%2fwww.pcmag.com%2fnews%2fgta-6-pc-rumors-whats-real-whats-just-hype&c=7854095666630727070&mkt=en-us",
+  "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d00261334330af62daa47df8ad38&url=https%3a%2f%2fcomicbook.com%2fgaming%2ffeature%2fjust-got-gta-6-for-christmas-heres-everything-you-need-to-do-in-chapter-1%2f&c=17382844564703521126&mkt=en-us"
  ],
  "used_clip_ids": [
   "VivaciousCallousYogurtDxCat-tcAghtrsbnP82HX2",
