@@ -1,92 +1,114 @@
 {
- "ts": 1798426626.5014274,
- "updated": "2026-12-28 02:57 UTC",
+ "ts": 1798499781.3518748,
+ "updated": "2026-12-28 23:16 UTC",
  "google_trends": [
   {
-   "query": "dallas stars",
+   "query": "gardner-webb vs south carolina",
    "traffic": "1000+",
    "news": [
     {
-     "title": "Edmonton Oilers at Columbus Blue Jackets - NHL Game Summary - Dec 27, 2026",
-     "url": "https://www.usatoday.com/sports/nhl/event/2026/2999393/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NHL&tile=7",
-     "source": "USA Today"
+     "title": "South Carolina women's basketball: Five Things to Watch - Gardner-Webb",
+     "url": "https://www.on3.com/teams/south-carolina-gamecocks/news/south-carolina-womens-basketball-five-things-to-watch-gardner-webb/",
+     "source": "On3"
     }
    ]
   },
   {
-   "query": "is lebron playing tonight",
-   "traffic": "1000+",
+   "query": "miami airport",
+   "traffic": "5000+",
    "news": [
     {
-     "title": "Game Recap: 76ers 126, Lakers 104 (Dec. 25)",
-     "url": "https://www.nba.com/watch/video/game-recap-76ers-126-lakers-104-dec-25",
-     "source": "NBA.com"
+     "title": "FAA issues alerts to flight \u2018constrained\u2019 areas in Central Florida and near Cuba",
+     "url": "https://www.local10.com/news/2026/12/27/faa-alerts-to-flight-constrained-areas-in-central-florida-near-cuba/",
+     "source": "WPLG Local 10"
     }
    ]
   },
   {
-   "query": "fantasy television",
+   "query": "carretera",
    "traffic": "200+",
    "news": [
     {
-     "title": "8 Fantasy Shows With Pilot Episodes That Are 10/10, No Notes",
-     "url": "https://collider.com/fantasy-shows-pilot-episodes-perfect/",
-     "source": "Collider"
+     "title": "Choque entre autob\u00fas y camioneta deja siete lesionados y paraliza la carretera Campeche-M\u00e9rida",
+     "url": "https://lainoticias.com/campeche/choque-autobus-camioneta-deja-cuatro-lesionados",
+     "source": "La i Noticias"
     }
    ]
   },
   {
-   "query": "terence steele",
+   "query": "what is the onion",
    "traffic": "200+",
    "news": [
     {
-     "title": "Cowboys Trio Fined by NFL Ahead of Jaguars Clash",
-     "url": "https://www.newsbreak.com/essentially-sports-363861119/5093476053102-cowboys-trio-fined-by-nfl-ahead-of-jaguars-clash",
-     "source": "NewsBreak: Local News & Alerts"
+     "title": "The fun part of Bowl Week: Duke's Mayo, Pop-Tarts, Snoop Dogg, The Onion and more steal the show",
+     "url": "https://apnews.com/article/bowl-week-pop-tarts-dukes-mayo-snoop-dogg-190951093db2d67e5934c4e478c7099e",
+     "source": "AP News"
     }
    ]
   },
   {
-   "query": "tyler goodson",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Cowboys' Tyler Goodson: Back in action in Week 16",
-     "url": "https://www.cbssports.com/fantasy/football/news/cowboys-tyler-goodson-back-in-action-in-week-16/",
-     "source": "CBS Sports"
-    }
-   ]
-  },
-  {
-   "query": "dallas cowboys injury",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Cowboys Lose Luke Schoonmaker to Ankle Injury Against Jaguars",
-     "url": "https://bsinews.id/en/cowboys-schoonmaker-ankle-injury-jaguars",
-     "source": "bsinews.id"
-    }
-   ]
-  },
-  {
-   "query": "von miller",
+   "query": "nocturne sydney sweeney hbo max",
    "traffic": "500+",
    "news": [
     {
-     "title": "Ian Rapoport Says Change Appears Coming for Cowboys, Brian Schottenheimer After Season",
-     "url": "https://www.yardbarker.com/nfl/articles/ian_rapoport_says_change_appears_coming_for_cowboys_brian_schottenheimer_after_season/s1_17615_44765646",
-     "source": "Yardbarker"
+     "title": "HBO Max Resurrects Sydney Sweeney's Forgotten Blumhouse Horror Movie",
+     "url": "https://www.cbr.com/sydney-sweeney-nocturne-hbo-max-january-2027/",
+     "source": "Comic Book Resources"
     }
    ]
   },
   {
-   "query": "cowboys coach",
-   "traffic": "2000+",
+   "query": "old dominion basketball",
+   "traffic": "500+",
    "news": [
     {
-     "title": "NOTES & QUOTES FROM 2026 WEEK 16 EDITION OF FOOTBALL NIGHT IN AMERICA ON NBC AND PEACOCK",
-     "url": "https://www.nbcsports.com/pressbox/press-releases/notes-quotes-from-2026-week-16-edition-of-football-night-in-america-on-nbc-and-peacock",
-     "source": "NBC Sports"
+     "title": "Old Dominion vs. Charleston Southern: Turnover Edge",
+     "url": "https://sports.yahoo.com/general/videos/old-dominion-vs-charleston-southern-184020814.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "query": "manny diaz",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "NCAA announces eligibility rules, transfer portal window for Class of 2022 athletes ahead of PCSA",
+     "url": "https://www.on3.com/news/ncaa-announces-eligibility-rules-transfer-portal-window-class-of-2022-athletes-protect-college-sports-act/",
+     "source": "On3"
+    }
+   ]
+  },
+  {
+   "query": "clemson football",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Clemson HC Dabo Swinney Talks About Program\u2019s Future",
+     "url": "https://sports.yahoo.com/college-football/articles/clemson-hc-dabo-swinney-talks-220645010.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "query": "mason west",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Mason West Delivers Controversial Hit Against Slovakia at World Juniors",
+     "url": "https://www.limapagi.id/en/mason-west-slovakia-world-juniors-hit",
+     "source": "Limapagi"
+    }
+   ]
+  },
+  {
+   "query": "world juniors",
+   "traffic": "1000+",
+   "news": [
+    {
+     "title": "Red Wings prospect breaks out at World Juniors at expense of another",
+     "url": "https://www.mlive.com/redwings/2026/12/red-wings-prospect-breaks-out-at-world-juniors-at-expense-of-another.html",
+     "source": "MLive.com"
     }
    ]
   }

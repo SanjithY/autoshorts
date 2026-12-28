@@ -708,6 +708,20 @@
      "privacy": "public"
     }
    ]
+  },
+  {
+   "time": "20261228-2316",
+   "format": "versus",
+   "title": "GTA 5 vs GTA 6: the numbers don't lie #gta6 #shorts",
+   "queue_file": null,
+   "results": [
+    {
+     "platform": "youtube",
+     "id": "_pQdokwRYbM",
+     "url": "https://youtube.com/shorts/_pQdokwRYbM",
+     "privacy": "public"
+    }
+   ]
   }
  ],
  "used_urls": [
@@ -750,7 +764,8 @@
  "used_bank": [
   "03_quiz",
   "b05_myth_platforms",
-  "b04_versus_iv"
+  "b04_versus_iv",
+  "02_versus"
  ],
  "yt_channel_id": "UCjl-OvfjO2btd3SXBFbQHpA"
 }
