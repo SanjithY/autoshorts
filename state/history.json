@@ -722,6 +722,20 @@
      "privacy": "public"
     }
    ]
+  },
+  {
+   "time": "20261230-0159",
+   "format": "stickman",
+   "title": "How to get 6 stars in GTA 6 (stickman edition) #gta6 #shorts",
+   "queue_file": null,
+   "results": [
+    {
+     "platform": "youtube",
+     "id": "4-Gbg9Wpmq8",
+     "url": "https://youtube.com/shorts/4-Gbg9Wpmq8",
+     "privacy": "public"
+    }
+   ]
   }
  ],
  "used_urls": [
@@ -765,7 +779,8 @@
   "03_quiz",
   "b05_myth_platforms",
   "b04_versus_iv",
-  "02_versus"
+  "02_versus",
+  "b11_stick_six_stars"
  ],
  "yt_channel_id": "UCjl-OvfjO2btd3SXBFbQHpA"
 }
