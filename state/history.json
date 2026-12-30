@@ -736,6 +736,20 @@
      "privacy": "public"
     }
    ]
+  },
+  {
+   "time": "20261230-2347",
+   "format": "news_flash",
+   "title": "A \u2018GTA 6\u2019 Patch Made Something Players Already Hate Even Worse #gta6 #shorts",
+   "queue_file": null,
+   "results": [
+    {
+     "platform": "youtube",
+     "id": "fAJTKobQ5Y0",
+     "url": "https://youtube.com/shorts/fAJTKobQ5Y0",
+     "privacy": "public"
+    }
+   ]
   }
  ],
  "used_urls": [
@@ -749,7 +763,8 @@
   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03c9e17548437a83ffc42acc3f7d80&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2frockstar-games%2fgta-6-players-can-t-stop-doomscrolling-in-the-game-art-really-does-imitate-life%2far-AA2hXD0P&c=2952704698335652465&mkt=en-us",
   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b03d427efaa496193c7c9d033c696f6&url=https%3a%2f%2fwww.msn.com%2fen-us%2fgaming%2frockstar-games%2fgta-6-players-can-t-stop-doomscrolling-in-the-game-art-really-does-imitate-life%2far-AA2hXD0P&c=2952704698335652465&mkt=en-us",
   "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b04d9df83ec478b82eee071b078eb05&url=https%3a%2f%2fwww.pcmag.com%2fnews%2fgta-6-pc-rumors-whats-real-whats-just-hype&c=7854095666630727070&mkt=en-us",
-  "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d00261334330af62daa47df8ad38&url=https%3a%2f%2fcomicbook.com%2fgaming%2ffeature%2fjust-got-gta-6-for-christmas-heres-everything-you-need-to-do-in-chapter-1%2f&c=17382844564703521126&mkt=en-us"
+  "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d00261334330af62daa47df8ad38&url=https%3a%2f%2fcomicbook.com%2fgaming%2ffeature%2fjust-got-gta-6-for-christmas-heres-everything-you-need-to-do-in-chapter-1%2f&c=17382844564703521126&mkt=en-us",
+  "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35980fc359473ca19c931255fde015&url=https%3a%2f%2fwww.forbes.com%2fsites%2fpaultassi%2f2026%2f12%2f30%2fa-gta-6-patch-made-something-players-already-hate-even-worse%2f&c=3394174953236812770&mkt=en-us"
  ],
  "used_clip_ids": [
   "VivaciousCallousYogurtDxCat-tcAghtrsbnP82HX2",
