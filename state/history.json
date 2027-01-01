@@ -750,6 +750,20 @@
      "privacy": "public"
     }
    ]
+  },
+  {
+   "time": "20270101-0253",
+   "format": "stat_shock",
+   "title": "Most GTA 6 players chose THIS console #gta6 #shorts",
+   "queue_file": null,
+   "results": [
+    {
+     "platform": "youtube",
+     "id": "WcvxR1gtOo0",
+     "url": "https://youtube.com/shorts/WcvxR1gtOo0",
+     "privacy": "public"
+    }
+   ]
   }
  ],
  "used_urls": [
@@ -795,7 +809,8 @@
   "b05_myth_platforms",
   "b04_versus_iv",
   "02_versus",
-  "b11_stick_six_stars"
+  "b11_stick_six_stars",
+  "b03_stat_playstation"
  ],
  "yt_channel_id": "UCjl-OvfjO2btd3SXBFbQHpA"
 }
