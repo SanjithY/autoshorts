@@ -764,6 +764,20 @@
      "privacy": "public"
     }
    ]
+  },
+  {
+   "time": "20270102-0119",
+   "format": "top_list",
+   "title": "GTA 6 cops track THESE things \ud83d\udc6e #gta6 #shorts",
+   "queue_file": null,
+   "results": [
+    {
+     "platform": "youtube",
+     "id": "MFFML4TyX1k",
+     "url": "https://youtube.com/shorts/MFFML4TyX1k",
+     "privacy": "public"
+    }
+   ]
   }
  ],
  "used_urls": [
@@ -810,7 +824,8 @@
   "b04_versus_iv",
   "02_versus",
   "b11_stick_six_stars",
-  "b03_stat_playstation"
+  "b03_stat_playstation",
+  "04_top_list"
  ],
  "yt_channel_id": "UCjl-OvfjO2btd3SXBFbQHpA"
 }

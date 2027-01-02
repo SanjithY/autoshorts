@@ -1,103 +1,108 @@
 {
- "ts": 1798772011.697784,
- "updated": "2027-01-01 02:53 UTC",
+ "ts": 1798852759.7293687,
+ "updated": "2027-01-02 01:19 UTC",
  "google_trends": [
   {
-   "query": "nelly",
-   "traffic": "2000+",
-   "news": [
-    {
-     "title": "Ashanti Reveals Her Engagement to Nelly Lasted Just Three Days Before Their Secret Wedding",
-     "url": "https://www.imdb.com/news/ni66172081/?ref_=nm_nwr_1",
-     "source": "IMDb"
-    }
-   ]
-  },
-  {
-   "query": "landman season 3 release date",
+   "query": "amber alert",
    "traffic": "500+",
    "news": [
     {
-     "title": "All the Taylor Sheridan Shows Coming in 2027",
-     "url": "https://www.imdb.com/es-es/news/ni66173398/?ref_=nwc_art_perm",
-     "source": "IMDb"
+     "title": "4-month-old E'ziyah Dickerson has been found",
+     "url": "https://news4sanantonio.com/news/local/amber-alert-missing-4-month-old-eziyah-dickerson-last-seen-monday-public-safety-texas-dps-missing-child",
+     "source": "WOAI"
     }
    ]
   },
   {
-   "query": "new york times",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-     "source": "NPR"
-    }
-   ]
-  },
-  {
-   "query": "zac taylor",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "Is Chase Brown Playing Tonight? Injury Update, Fantasy Advice for Week 17",
-     "url": "https://athlonsports.com/nfl/trending/is-chase-brown-playing-tonight-injury-update-fantasy-advice-for-week-17",
-     "source": "Athlon Sports"
-    }
-   ]
-  },
-  {
-   "query": "his and hers",
-   "traffic": "200+",
-   "news": [
-    {
-     "title": "The Most-Watched TV Shows Of 2026: Which Are Returning In 2027?",
-     "url": "https://geekvibesnation.com/most-watched-tv-shows-2026-returning-2027/",
-     "source": "Geek Vibes Nation"
-    }
-   ]
-  },
-  {
-   "query": "emily blunt",
-   "traffic": "1000+",
-   "news": [
-    {
-     "title": "On the run",
-     "url": "https://beforesandafters.com/2026/12/28/on-the-run/",
-     "source": "befores & afters"
-    }
-   ]
-  },
-  {
-   "query": "tom holland",
+   "query": "rj barrett",
    "traffic": "2000+",
    "news": [
     {
-     "title": "Tom Holland wears tight black briefs in leaked 'Spider-Man' video",
-     "url": "https://www.out.com/celebs/tom-holland-spider-man-bathhouse",
-     "source": "Out Magazine"
+     "title": "Wizards instantly found out Trae Young problems are worse without Anthony Davis",
+     "url": "https://wizofawes.com/washington-wizards-instantly-found-out-trae-young-problems-worse-without-anthony-davis",
+     "source": "Wiz of Awes"
     }
    ]
   },
   {
-   "query": "bryan cook",
-   "traffic": "200+",
+   "query": "brentson buckner",
+   "traffic": "500+",
+   "news": []
+  },
+  {
+   "query": "jalen duren",
+   "traffic": "500+",
    "news": [
     {
-     "title": "Bengals Star Defender Dealing With New Injury, Questionable to Come Back in Raven's Game",
-     "url": "https://www.si.com/nfl/bengals/onsi/bengals-star-defender-dealing-with-new-injury-questionable-to-come-back-in-raven-s-game-01mb7gfjrmdf",
-     "source": "Sports Illustrated"
+     "title": "Pistons hand Pelicans 9th straight loss to finish 2026 strong",
+     "url": "https://www.mlive.com/pistons/2026/12/pistons-hand-pelicans-9th-straight-loss-to-finish-2026-strong.html",
+     "source": "MLive.com"
     }
    ]
   },
   {
-   "query": "miami vice",
+   "query": "ro khanna",
    "traffic": "200+",
    "news": [
     {
-     "title": "Miami Vice: The Director\u2019s Final Cut (4K UHD Review)",
-     "url": "https://thedigitalbits.com/reviews/item/miami-vice-the-director-s-final-cut-4k-uhd-review",
-     "source": "The Digital Bits"
+     "title": "Sen. Kelly on U.S. strikes on Cuba: \u2018People are gonna have to answer questions under oath\u2019",
+     "url": "https://www.cnn.com/2026/12/29/politics/video/ac360-sen-mark-kelly-cuba",
+     "source": "CNN"
+    }
+   ]
+  },
+  {
+   "query": "irgc",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes",
+     "url": "https://www.wsj.com/world/middle-east/seafarers-suffer-deadliest-month-since-march-as-iran-steps-up-strikes-78f5e04b",
+     "source": "WSJ"
+    }
+   ]
+  },
+  {
+   "query": "stick",
+   "traffic": "2000+",
+   "news": [
+    {
+     "title": "Scientists Reveal How Many People Actually Keep Their New Year\u2019s Resolutions",
+     "url": "https://scitechdaily.com/scientists-reveal-how-many-people-actually-keep-their-new-years-resolutions/",
+     "source": "SciTechDaily"
+    }
+   ]
+  },
+  {
+   "query": "shaq",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "Shaquille O\u2019Neal Hearing \u2018Rumors\u2019 About Blockbuster Nikola Jokic Trade",
+     "url": "https://thespun.com/nba/shaquille-oneal-hearing-rumors-about-blockbuster-nikola-jokic-trade",
+     "source": "The Spun"
+    }
+   ]
+  },
+  {
+   "query": "quinn hughes",
+   "traffic": "500+",
+   "news": [
+    {
+     "title": "MN Wild Teammates Still Strongly in Quinn Hughes\u2019 Corner",
+     "url": "https://sports.yahoo.com/nhl/articles/mn-wild-teammates-still-strongly-181147496.html",
+     "source": "Yahoo Sports"
+    }
+   ]
+  },
+  {
+   "query": "dubai news",
+   "traffic": "200+",
+   "news": [
+    {
+     "title": "Where To Park If You\u2019re Heading Out To Watch Dubai\u2019s NYE 2027 Fireworks",
+     "url": "https://lovin.co/dubai/en/news/where-to-park-if-youre-heading-out-to-watch-dubais-nye-2027-fireworks/",
+     "source": "lovin.co"
     }
    ]
   }
